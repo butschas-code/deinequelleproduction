@@ -870,6 +870,9 @@ export function DesignFooter() {
                 </li>
               ))}
               <li>
+                <Link href="/schlafprobleme">Schlafprobleme</Link>
+              </li>
+              <li>
                 <Link href="/kontakt">Kontakt</Link>
               </li>
             </ul>

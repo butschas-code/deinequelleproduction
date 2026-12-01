@@ -1,0 +1,488 @@
+.landing {
+  --paper: #faf8f2;
+  --ink: #26372e;
+  --green: #254b39;
+  --muted: #4c5d50;
+  --line: #d6ded1;
+  --gutter: clamp(1.25rem, 5.5vw, 5.5rem);
+  --section-spacing: clamp(3rem, 6.5vw, 6rem);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+.landing .container {
+  width: min(100% - var(--gutter) * 2, 75rem);
+  margin-inline: auto;
+}
+
+.landing h1,
+.landing h2,
+.landing h3 {
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.landing h1,
+.landing h2 {
+  font-weight: 400;
+  letter-spacing: -0.045em;
+}
+
+.landing h2 {
+  font-size: clamp(2.1rem, 4.1vw, 3.6rem);
+}
+
+.landing h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.landing .hero {
+  padding-block: clamp(9rem, 12vw, 11rem) clamp(2.25rem, 4.5vw, 4.25rem);
+  background: #e9eee4;
+}
+
+.landing .heroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.75rem, 4.5vw, 4.5rem);
+}
+
+.landing .eyebrow {
+  margin-bottom: 1.1rem;
+  color: var(--green);
+  font-size: 0.7825rem;
+  font-weight: 500;
+  letter-spacing: 0.105em;
+  text-transform: uppercase;
+}
+
+.landing h1 {
+  margin-bottom: 1.1rem;
+  font-size: clamp(2.8rem, 5.45vw, 5.35rem);
+}
+
+.landing h1 em {
+  display: block;
+  font-weight: 300;
+}
+
+.landing .lead {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 45ch;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 1.45vw, 1.22rem);
+}
+
+.landing .heroVisual {
+  position: relative;
+  align-self: stretch;
+  min-height: clamp(24rem, 35vw, 34rem);
+  overflow: hidden;
+  border-radius: 48% 48% 0.75rem 0.75rem / 2.2rem 2.2rem 0.75rem 0.75rem;
+  background: #d5d7c8;
+}
+
+.landing .heroVisual img {
+  object-fit: cover;
+  object-position: 68% 50%;
+}
+
+.landing .heroContact {
+  margin-top: 1.25rem;
+}
+
+.landing .stepsSection,
+.landing .method,
+.landing .faq,
+.landing .final {
+  padding-block: var(--section-spacing);
+}
+
+.landing .stepsSection {
+  border-bottom: 1px solid var(--line);
+}
+
+.landing .steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin-top: 1.65rem;
+}
+
+.landing .stepsContact {
+  max-width: 42rem;
+  margin: 1.25rem auto 0;
+}
+
+.landing .steps li {
+  display: grid;
+  align-content: start;
+  gap: 0.9rem;
+  padding: clamp(1.1rem, 2.25vw, 1.65rem);
+  border: 1px solid var(--line);
+  border-radius: 0.55rem;
+  background: #fdfcf8;
+}
+
+.landing .stepNumber {
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+  border-radius: 50%;
+  background: #e3ebdf;
+  color: var(--green);
+  font-weight: 500;
+}
+
+.landing .steps p,
+.landing .methodList p {
+  margin-top: 0.35rem;
+  color: var(--muted);
+}
+
+.landing .approach {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 0.8rem;
+  margin-top: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.landing .triedPanel,
+.landing .approachPanel {
+  padding: clamp(1.25rem, 3.5vw, 2.75rem);
+  border-radius: 0.65rem;
+}
+
+.landing .triedPanel {
+  border: 1px solid #ded7ca;
+  background: #f0eae0;
+}
+
+.landing .triedPanel h2 {
+  color: var(--green);
+  font-size: clamp(1.75rem, 2.9vw, 2.4rem);
+}
+
+.landing .remedies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 1.05rem;
+}
+
+.landing .remedies li {
+  padding: 0.3rem 0.75rem;
+  border: 1px solid #ded7ca;
+  border-radius: 1rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 0.9375rem;
+}
+
+.landing .triedPanel p {
+  color: var(--muted);
+}
+
+.landing .approachPanel {
+  background: var(--green);
+  color: var(--paper);
+}
+
+.landing .approachPanel h2 {
+  max-width: 22ch;
+  font-size: clamp(1.95rem, 3.3vw, 3rem);
+  text-wrap: pretty;
+}
+
+.landing .approachPanel p {
+  max-width: 49ch;
+  margin-top: 0.85rem;
+  color: #e3ebdf;
+  font-size: clamp(1.0625rem, 1.5vw, 1.21875rem);
+}
+
+.landing .method {
+  background: #f2f4eb;
+}
+
+.landing .methodHeader {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(0.9rem, 5vw, 5rem);
+}
+
+.landing .methodHeader p {
+  max-width: 48ch;
+  color: var(--muted);
+}
+
+.landing .methodIntro {
+  margin-block: clamp(1.75rem, 4vw, 3.25rem) 0.85rem;
+  color: var(--green);
+  font-size: clamp(1.3rem, 2vw, 1.65rem);
+}
+
+.landing .methodList {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.landing .methodList li {
+  padding: clamp(1rem, 2.3vw, 1.65rem);
+  border: 1px solid var(--line);
+  border-radius: 0.55rem;
+  background: var(--paper);
+}
+
+.landing .methodList h4 {
+  color: var(--green);
+  font-family: var(--f-d);
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.landing .profile {
+  position: relative;
+  isolation: isolate;
+  background: #e9eee4;
+}
+
+.landing .profilePicture {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  display: block;
+}
+
+.landing .profilePicture::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #e9eee4 0%, rgb(233 238 228 / 96%) 27%, rgb(233 238 228 / 86%) 42%, transparent 58%);
+  content: "";
+}
+
+.landing .portrait {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 65% 32%;
+}
+
+.landing .profileInner {
+  display: flex;
+  min-height: 34rem;
+  align-items: center;
+  padding-block: clamp(2.75rem, 5.25vw, 5.5rem);
+}
+
+.landing .profileCopy {
+  width: 50%;
+  max-width: 36rem;
+  padding-right: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+.landing .profileCopy > p {
+  margin-top: 0.85rem;
+  color: var(--muted);
+}
+
+.landing .credentials {
+  margin-top: 1.35rem;
+  padding-inline: clamp(1rem, 2vw, 1.35rem);
+  border: 1px solid #ded7ca;
+  border-radius: 0.65rem;
+  background: var(--paper);
+}
+
+.landing .credentials > div {
+  padding-block: 0.75rem;
+}
+
+.landing .credentials > div + div {
+  border-top: 1px solid #ded7ca;
+}
+
+.landing .credentials dt {
+  color: var(--green);
+  font-weight: 500;
+}
+
+.landing .credentials dd {
+  margin-top: 0.15rem;
+  color: var(--muted);
+}
+
+.landing .faqGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.65fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 6vw, 6rem);
+}
+
+.landing .faqList {
+  border-top: 1px solid var(--line);
+}
+
+.landing .faqList details {
+  padding-inline: 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.landing .faqList summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  min-height: 3.5rem;
+  padding-block: 0.8rem;
+  color: var(--green);
+  font-weight: 500;
+  list-style: none;
+  cursor: pointer;
+}
+
+.landing .faqList summary::-webkit-details-marker {
+  display: none;
+}
+
+.landing .faqList summary::after {
+  content: "";
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background:
+    linear-gradient(var(--green), var(--green)) center / 0.5rem 1px no-repeat,
+    linear-gradient(var(--green), var(--green)) center / 1px 0.5rem no-repeat,
+    #e3ebdf;
+}
+
+.landing .faqList details[open] summary::after {
+  background-size: 0.5rem 1px, 0 0;
+}
+
+.landing .faqList summary:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.landing .faqList p {
+  max-width: 62ch;
+  padding-bottom: 0.9rem;
+  color: var(--muted);
+}
+
+.landing .faqList a {
+  color: var(--green);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.landing .final {
+  background: var(--green);
+  color: var(--paper);
+}
+
+.landing .finalContact {
+  max-width: 42rem;
+}
+
+.landing .medicalNote {
+  max-width: 51ch;
+  margin: 1.65rem auto 0;
+  color: #d5e2d4;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+@media (max-width: 960px) {
+  .landing .hero {
+    padding-top: 6.4rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .landing .steps,
+  .landing .methodList {
+    grid-template-columns: 1fr;
+  }
+
+  .landing .steps li {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+@media (max-width: 767px) {
+  .landing .profilePicture {
+    position: relative;
+    z-index: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .landing .profilePicture::after {
+    background: linear-gradient(to bottom, transparent 78%, #e9eee4);
+  }
+
+  .landing .portrait {
+    object-position: center;
+  }
+
+  .landing .profileInner {
+    display: block;
+    min-height: 0;
+    padding-block: 1.4rem var(--section-spacing);
+  }
+
+  .landing .profileCopy {
+    width: 100%;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .landing .heroGrid,
+  .landing .approach,
+  .landing .faqGrid,
+  .landing .methodHeader {
+    grid-template-columns: 1fr;
+  }
+
+  .landing .heroGrid {
+    gap: 1.4rem;
+  }
+
+  .landing h1 {
+    margin-bottom: 0.9rem;
+    font-size: clamp(2.35rem, 10vw, 2.8rem);
+  }
+
+  .landing .eyebrow {
+    margin-bottom: 0.8rem;
+  }
+
+  .landing .lead {
+    font-size: 1rem;
+  }
+
+  .landing .heroVisual {
+    min-height: 10rem;
+    aspect-ratio: 2.1;
+    border-radius: 0.6rem;
+  }
+
+  .landing .heroVisual img {
+    object-position: 50% 62%;
+  }
+
+}
