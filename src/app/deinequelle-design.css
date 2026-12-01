@@ -6966,31 +6966,31 @@ html:has(.deinequelle-design-root) {
   }
 }
 
-.deinequelle-design-page:has(#hero.hero-home) #cta-final .cta-h2,
-.deinequelle-design-page:has(#hero.hero-home) #cta-final .cta-h2 em {
+.deinequelle-design-page:is(.deinequelle-home-page, :has(#hero.hero-home)) #cta-final .cta-h2,
+.deinequelle-design-page:is(.deinequelle-home-page, :has(#hero.hero-home)) #cta-final .cta-h2 em {
   color: var(--accent-dark) !important;
 }
 
-.deinequelle-design-page:has(#hero.hero-home) #cta-final .cta-h2::before,
-.deinequelle-design-page:has(#hero.hero-home) #cta-final .cta-h2::after {
+.deinequelle-design-page:is(.deinequelle-home-page, :has(#hero.hero-home)) #cta-final .cta-h2::before,
+.deinequelle-design-page:is(.deinequelle-home-page, :has(#hero.hero-home)) #cta-final .cta-h2::after {
   color: var(--accent-dark) !important;
 }
 
-.deinequelle-design-page:has(#hero.hero-home) #cta-final .home-balance-quote {
+.deinequelle-design-page:is(.deinequelle-home-page, :has(#hero.hero-home)) #cta-final .home-balance-quote {
   max-width: 12ch !important;
 }
 
-.deinequelle-design-page:has(#hero.hero-home) #cta-final .home-balance-quote span {
+.deinequelle-design-page:is(.deinequelle-home-page, :has(#hero.hero-home)) #cta-final .home-balance-quote span {
   display: block;
 }
 
-.deinequelle-design-page:has(#hero.hero-home) #cta-final .home-balance-quote .quote-open,
-.deinequelle-design-page:has(#hero.hero-home) #cta-final .home-balance-quote .quote-close {
+.deinequelle-design-page:is(.deinequelle-home-page, :has(#hero.hero-home)) #cta-final .home-balance-quote .quote-open,
+.deinequelle-design-page:is(.deinequelle-home-page, :has(#hero.hero-home)) #cta-final .home-balance-quote .quote-close {
   display: inline;
 }
 
-.deinequelle-design-page:has(#hero.hero-home) #cta-final .home-balance-quote::before,
-.deinequelle-design-page:has(#hero.hero-home) #cta-final .home-balance-quote::after {
+.deinequelle-design-page:is(.deinequelle-home-page, :has(#hero.hero-home)) #cta-final .home-balance-quote::before,
+.deinequelle-design-page:is(.deinequelle-home-page, :has(#hero.hero-home)) #cta-final .home-balance-quote::after {
   content: none !important;
 }
 

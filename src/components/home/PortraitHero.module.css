@@ -1,0 +1,350 @@
+.preview {
+  --portrait-surface: #edf0e7;
+  background: var(--portrait-surface);
+  padding-top: 144px;
+  font-synthesis: none;
+}
+
+:global(html):has(.preview),
+:global(body):has(.preview) {
+  overflow-x: clip;
+  background: #fff;
+}
+
+:global(body):has(.preview) :global(.deinequelle-design-chrome #nav) {
+  background: #edf0e7;
+  border: 0;
+  box-shadow: none;
+}
+
+.hero {
+  color: var(--sage-dark);
+  background: var(--portrait-surface);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(40px, 5vw, 80px);
+  max-width: 1500px;
+  margin-inline: auto;
+  padding: 20px clamp(32px, 5.5vw, 88px) 48px;
+  min-height: min(760px, calc(100svh - 144px));
+}
+
+.portrait {
+  grid-column: 2;
+  grid-row: 1;
+  width: 100%;
+  max-width: clamp(340px, calc((100svh - 280px) * 0.8), 470px);
+  justify-self: end;
+  margin: 0;
+}
+
+.photo {
+  position: relative;
+  border-radius: clamp(20px, 2.2vw, 32px);
+  overflow: clip;
+  box-shadow: 0 18px 42px -16px rgb(46 74 46 / 28%);
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.content {
+  grid-column: 1;
+  grid-row: 1;
+  padding-bottom: 34px;
+}
+
+.preview .hero .title {
+  max-width: 17ch;
+  margin: 0;
+  font-size: clamp(54px, 5.2vw, 80px) !important;
+  hyphens: none;
+  overflow-wrap: normal;
+  text-wrap: balance;
+}
+
+.title span, .title em { display: block; }
+.preview .hero .title em { margin-top: 12px; font-size: 0.94em !important; }
+
+.hero .lead {
+  max-width: 40ch;
+  margin: 30px 0 0;
+  color: var(--sage-dark);
+  font-size: clamp(20px, 1.65vw, 24px);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+.hero .actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 32px 0 0;
+}
+
+.hero .actions :global(.btn-primary) {
+  justify-content: space-between;
+  color: var(--sage-dark);
+  border-color: color-mix(in srgb, var(--sage-dark) 34%, var(--sand) 66%);
+}
+
+.hero .actions :global(.btn-primary:hover) {
+  background: var(--sage-dark);
+  border-color: var(--sage-dark);
+  color: var(--beige);
+}
+
+.hero .actions :global(.btn-pi) svg { width: 14px; height: 14px; flex-shrink: 0; }
+.hero .actions :global(.btn-primary .btn-pi) { background: color-mix(in srgb, var(--sage-dark) 12%, transparent); }
+.hero .actions :global(.btn-whatsapp) { width: 100%; }
+.hero .actions :global(.btn-whatsapp .btn-pi) { margin-left: auto; }
+.hero .actions :global(a), .hero .actions :global(button) { transition: transform 220ms var(--ease); }
+.hero .actions :global(a:focus-visible), .hero .actions :global(button:focus-visible) { outline: 2px solid var(--sage-dark); outline-offset: 5px; }
+.hero .actions :global(a:active), .hero .actions :global(button:active) { transform: scale(0.98); }
+.hero .actions :global(button:disabled) { opacity: 0.5; cursor: not-allowed; }
+
+.signature { padding-top: 17px; }
+.hero .name { margin: 0; font-size: 21px; font-weight: 500; line-height: 1.4; }
+.hero .location { margin: 3px 0 0; color: var(--sage-dark); font-size: 16px; line-height: 1.5; }
+
+@media (min-width: 768px) and (max-width: 1100px) {
+  .inner { gap: 32px; padding-inline: 32px; }
+  .preview .hero .title { font-size: 50px !important; }
+  .hero .lead { font-size: 20px; }
+}
+
+@media (min-width: 961px) and (max-width: 1400px) {
+  :global(body):has(.preview) :global(.deinequelle-design-chrome #nav) { padding-inline: 40px; gap: 24px; }
+  :global(body):has(.preview) :global(.deinequelle-design-chrome .nav-logo-wrap) { height: 110px; }
+  :global(body):has(.preview) :global(.deinequelle-design-chrome .nav-links) { gap: 22px; justify-content: center; }
+  :global(body):has(.preview) :global(.deinequelle-design-chrome .nav-links a) { font-size: 14px; }
+}
+
+@media (max-width: 960px) {
+  :global(body):has(.preview) :global(.deinequelle-design-chrome #nav) { background: #fff !important; }
+}
+
+@media (max-width: 767px) {
+  .preview { padding-top: 96px; background: #fff; }
+  .hero { background: #fff; }
+  .inner { display: flex; flex-direction: column; gap: 0; min-height: auto; padding: 0; }
+  .portrait { position: relative; max-width: none; }
+  .photo { border-radius: 0; box-shadow: none; }
+  .portrait::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgb(22 37 23 / 80%), transparent 48%);
+    pointer-events: none;
+  }
+  .signature { position: absolute; z-index: 1; bottom: 16px; left: 24px; right: 24px; padding: 0; }
+  .hero .name { font-size: 16px; color: #fff; }
+  .hero .location { margin-top: 2px; font-size: 14px; color: #fff; }
+  .content { width: 100%; padding: 34px 24px 44px; }
+  .preview .hero .title { font-size: clamp(38px, 10.8vw, 68px) !important; max-width: 17ch; }
+  .preview .hero .title em { margin-top: 10px; }
+  .hero .lead { margin-top: 24px; font-size: 20px; line-height: 1.6; }
+  .hero .actions { width: 100%; margin-top: 26px; }
+  .hero .actions :global(.btn-primary) { justify-content: space-between; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero .actions :global(a), .hero .actions :global(button) { transition: none; }
+}
+
+.coverPreview {
+  --portrait-surface: var(--sage);
+}
+
+.coverPreview .hero {
+  position: relative;
+  isolation: isolate;
+  background: var(--portrait-surface);
+}
+
+.coverPreview .coverIntro:global(#erklaert) {
+  border-top: 0;
+}
+
+.coverPreview .coverIntro :global(.erkl-body) {
+  color: var(--sage-dark);
+}
+
+.coverPreview .coverIntro :global(.erkl-body + .erkl-body) {
+  margin-top: 1.25em;
+}
+
+.signatureImage {
+  display: block;
+  width: min(100%, clamp(210px, 24vw, 365px));
+  height: auto;
+  margin-inline: auto;
+  filter: drop-shadow(0 1px 5px var(--portrait-surface));
+}
+
+.coverPreview .hero .credential {
+  margin: 5px 0 0;
+  color: var(--sage-dark);
+  font-size: clamp(14px, 1.2vw, 17px);
+  font-weight: 500;
+  line-height: 1.4;
+  text-shadow: 0 1px 5px var(--portrait-surface), 0 0 10px var(--portrait-surface);
+}
+
+.coverPhoto {
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+@media (min-width: 961px) {
+  .coverPreview { padding-top: 0; }
+
+  :global(body):has(.coverPreview) :global(.deinequelle-design-chrome #nav:not(.scrolled)) {
+    background: transparent;
+  }
+
+  .coverPreview .inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    min-height: 100svh;
+    padding-block: 144px 58px;
+  }
+
+  .coverPreview .portrait {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+  }
+
+  .coverPhoto {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(to top, var(--portrait-surface), transparent 34%),
+      linear-gradient(90deg, rgb(233 240 230 / 86%), rgb(233 240 230 / 38%) 36%, transparent 58%),
+      url("/images/hero/claudia-dimmler-kinesiologie-yoga-adligenswil-desktop.webp");
+    background-position: 68% 30%;
+  }
+
+  .coverPreview .content {
+    position: relative;
+    padding-bottom: 0;
+  }
+
+  .coverPreview .signature {
+    position: absolute;
+    left: 68%;
+    bottom: clamp(34px, 8vh, 90px);
+    transform: translateX(-50%);
+    width: max-content;
+    padding: 0;
+    text-align: center;
+  }
+}
+
+@media (min-width: 961px) and (max-width: 1100px) {
+  :global(body):has(.coverPreview) :global(.deinequelle-design-chrome #nav) {
+    padding-inline: 26px;
+    gap: 16px;
+  }
+
+  :global(body):has(.coverPreview) :global(.deinequelle-design-chrome .nav-links) {
+    gap: 15px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 960px) {
+  :global(body):has(.coverPreview) :global(.deinequelle-design-chrome #nav) {
+    display: flex;
+    overflow: visible;
+  }
+
+  :global(body):has(.coverPreview) :global(.deinequelle-design-chrome .nav-logo-img) {
+    width: auto;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .coverPreview .inner { display: block; padding: 0; min-height: auto; }
+  .coverPreview .portrait { position: relative; max-width: none; }
+  .coverPreview .coverPhoto { aspect-ratio: 2 / 1; background-position: center 12%; }
+  .coverPreview .content { padding: 34px 40px 44px; }
+}
+
+@media (max-width: 960px) {
+  .preview.coverPreview {
+    padding-top: calc(4.25rem + env(safe-area-inset-top, 0px));
+    background: var(--portrait-surface);
+  }
+
+  :global(body):has(.coverPreview) :global(.deinequelle-design-chrome #nav) {
+    background: var(--sage) !important;
+  }
+
+  .coverPhoto {
+    aspect-ratio: 4 / 3;
+    background-image:
+      linear-gradient(to bottom, var(--portrait-surface), transparent 18%),
+      linear-gradient(to top, var(--portrait-surface), transparent 40%),
+      url("/images/hero/claudia-dimmler-portraet-adligenswil-mobil.webp");
+    background-position: center;
+  }
+
+  .coverPreview .portrait::after { content: none; }
+
+  .coverPreview .signature {
+    position: absolute;
+    bottom: 16px;
+    inset-inline: 24px;
+    padding: 0;
+    text-align: center;
+  }
+
+  .coverPreview .content {
+    text-align: center;
+  }
+
+  .coverPreview .hero :is(.title, .lead, .actions) {
+    margin-inline: auto;
+  }
+
+  .coverPreview .hero .actions {
+    width: min(100%, 22rem);
+  }
+
+  .coverPreview .actions :global(:is(.btn-primary, .btn-whatsapp)) {
+    display: grid;
+    grid-template-columns: 27px minmax(0, 1fr) 27px;
+    justify-items: center;
+    padding-inline: 0.7rem;
+    text-align: center;
+  }
+
+  .coverPreview .actions :global(.btn-primary)::before {
+    content: "";
+  }
+
+  .coverPreview .actions :global(.btn-whatsapp-copy) {
+    align-items: center;
+  }
+
+  .coverPreview .actions :global(.btn-whatsapp .btn-pi) {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 759px) {
+  .preview.coverPreview {
+    padding-top: calc(3.9rem + env(safe-area-inset-top, 0px));
+  }
+}
