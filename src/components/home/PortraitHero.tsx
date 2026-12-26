@@ -51,8 +51,8 @@ export function PortraitHero({ cover = false }: { cover?: boolean }) {
                   className={styles.signatureImage}
                   src="/images/hero/claudia-dimmler-signature.svg"
                   alt={portraitHero.practitioner}
-                  width={402}
-                  height={77}
+                  width={412}
+                  height={79}
                   loading="eager"
                   unoptimized
                 />
