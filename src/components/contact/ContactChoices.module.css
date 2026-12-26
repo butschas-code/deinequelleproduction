@@ -32,6 +32,15 @@
   --choice-outline: #356276;
 }
 
+.panel.panel[data-theme="warm"] {
+  --choice-surface: #f5ece5;
+  --choice-ink: #6e4a3d;
+  --choice-body: #513930;
+  --choice-accent: #6e4a3d;
+  --choice-hover: #583a2f;
+  --choice-outline: #6e4a3d;
+}
+
 .panel .heading {
   margin: 0 0 0.5rem;
   font-family: var(--f-display-block);

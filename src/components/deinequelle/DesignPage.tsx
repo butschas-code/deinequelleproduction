@@ -870,6 +870,23 @@ export function DesignFooter() {
               </li>
             </ul>
           </div>
+          <div className="footer-col links-col">
+            <h4>Schwerpunkte</h4>
+            <ul>
+              <li>
+                <Link href="/schlafprobleme">Schlafprobleme</Link>
+              </li>
+              <li>
+                <Link href="/kinderwunsch">Kinderwunsch</Link>
+              </li>
+              <li>
+                <Link href="/zyklusbeschwerden">Zyklusbeschwerden</Link>
+              </li>
+              <li>
+                <Link href="/nackenschmerzen">Nackenschmerzen</Link>
+              </li>
+            </ul>
+          </div>
           <div className="footer-col contact-col">
             <h4>Kontakt</h4>
             <address>

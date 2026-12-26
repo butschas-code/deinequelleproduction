@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -p 3427",
     "build": "next build",
-    "start": "next start",
+    "start": "next start -p 3427",
     "lint": "eslint",
     "images:audit": "node scripts/commit-live-webps.mjs",
     "images:optimize": "node scripts/commit-live-webps.mjs",

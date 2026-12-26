@@ -11,24 +11,48 @@ const headings = {
 } as const;
 
 export type ContactTopic = keyof typeof headings;
+export type ContactTheme = "sage" | "wine" | "blue" | "warm";
 
-export function ContactChoices({ topic }: { topic: ContactTopic }) {
-  const heading = headings[topic];
-  const theme = topic === "Kinderwunsch" ? "wine" : topic === "Sportkinesiologie" ? "blue" : undefined;
+type ContactChoicesProps = {
+  topic: ContactTopic;
+  theme?: ContactTheme;
+  heading?: string;
+  description?: string;
+  showIntro?: boolean;
+  whatsappMessage?: string;
+};
+
+export function ContactChoices({
+  topic,
+  theme,
+  heading = headings[topic],
+  description = "Ich beantworte deine Fragen gerne im Gespräch oder per WhatsApp.",
+  showIntro = true,
+  whatsappMessage,
+}: ContactChoicesProps) {
+  const resolvedTheme =
+    theme === "sage"
+      ? undefined
+      : (theme ?? (topic === "Kinderwunsch" ? "wine" : topic === "Sportkinesiologie" ? "blue" : undefined));
+  const whatsappHref = whatsappMessage
+    ? `${site.whatsappUrl}?text=${encodeURIComponent(whatsappMessage)}`
+    : site.whatsappUrl;
 
   return (
-    <div className={styles.panel} role="group" aria-label={heading} data-theme={theme}>
-      <h2 className={styles.heading}>{heading}</h2>
-      <p className={styles.description}>
-        Ich beantworte deine Fragen gerne im Gespräch oder per WhatsApp.
-      </p>
+    <div className={styles.panel} role="group" aria-label={heading} data-theme={resolvedTheme}>
+      {showIntro && (
+        <>
+          <h2 className={styles.heading}>{heading}</h2>
+          <p className={styles.description}>{description}</p>
+        </>
+      )}
       <div className={styles.actions}>
         <ContactAction href={site.infoConversationHref} className={`${styles.button} ${styles.primary}`}>
           <span className={styles.label}>Kostenfreies Infogespräch anfragen</span>
           <span className={styles.arrow} aria-hidden="true">↗</span>
         </ContactAction>
         <span className={styles.or}>oder</span>
-        <a href={site.whatsappUrl} className={`${styles.button} ${styles.whatsapp}`} target="_blank" rel="noopener noreferrer">
+        <a href={whatsappHref} className={`${styles.button} ${styles.whatsapp}`} target="_blank" rel="noopener noreferrer">
           <WhatsAppIcon className={styles.icon} />
           <span className={styles.copy}>
             <span className={styles.label}>Per WhatsApp schreiben</span>

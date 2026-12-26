@@ -57,16 +57,6 @@ const nextConfig: NextConfig = {
         statusCode: 301,
       },
       {
-        source: "/kinderwunsch",
-        destination: "/leistungen/kinderwunsch",
-        statusCode: 301,
-      },
-      {
-        source: "/kinderwunsch/",
-        destination: "/leistungen/kinderwunsch",
-        statusCode: 301,
-      },
-      {
         source: "/infos",
         destination: "/kontakt",
         statusCode: 301,

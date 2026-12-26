@@ -192,3 +192,7 @@ npm run lint              # ESLint
 npm run reviews:fetch     # fetch Google reviews (requires API key)
 npm run reviews:resolve-place-id  # resolve Google Place ID
 ```
+
+## Git Commits
+
+- In any project initialized with Git (`.git`), commit your changes after completing each build phase or feature (`feat`).
