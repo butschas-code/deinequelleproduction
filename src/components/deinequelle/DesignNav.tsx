@@ -37,6 +37,15 @@ export function DesignNav() {
   }, []);
 
   useEffect(() => {
+    const mq = window.matchMedia("(min-width: 1181px)");
+    const onChange = (event: MediaQueryListEvent) => {
+      if (event.matches) setMenuOpen(false);
+    };
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
+  }, []);
+
+  useEffect(() => {
     const nav = document.getElementById("nav");
     if (!nav) return;
 
@@ -58,6 +67,7 @@ export function DesignNav() {
         role="dialog"
         aria-modal="true"
         aria-label="Navigation"
+        aria-hidden={!menuOpen}
         className={menuOpen ? "open" : undefined}
       >
         {designNavItems.map((item) => (
@@ -124,8 +134,9 @@ export function DesignNav() {
         <button
           className={`nav-ham${menuOpen ? " open" : ""}`}
           id="ham"
-          aria-label="Menü öffnen"
+          aria-label={menuOpen ? "Menü schliessen" : "Menü öffnen"}
           aria-expanded={menuOpen}
+          aria-controls="mob-overlay"
           type="button"
           onClick={() => setMenuOpen((open) => !open)}
         >

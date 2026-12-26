@@ -482,10 +482,10 @@ html:has(.deinequelle-design-root) {
 
     /* ═══════════════════════════════════════════════════════════════
    OPTION D NAV — Logo Left, Links Centre, CTA Right
-   Logo starts large (130px), shrinks on scroll (68px)
-   Desktop only — mobile nav is fully defined in the 960px block below.
+   Desktop nav starts at 1181px so all 6 links + CTA fit cleanly.
+   Tablet & mobile nav (<= 1180px) is defined in one block below.
 ═══════════════════════════════════════════════════════════════ */
-    @media (min-width: 961px) {
+    @media (min-width: 1181px) {
 
     /* Navbar bar itself */
     .deinequelle-design-chrome #nav {
@@ -494,15 +494,15 @@ html:has(.deinequelle-design-root) {
       left: 0;
       right: 0;
       width: 100%;
-      height: 96px;
+      height: clamp(104px, 7.6vw, 118px);
       display: flex;
       align-items: center;
-      gap: 1.75rem;
-      padding: 0 5.5rem;
+      justify-content: space-between;
+      gap: clamp(1rem, 2vw, 2.25rem);
+      padding: 0 clamp(1.75rem, 4.5vw, 5.5rem);
       z-index: 9998;
       background: transparent;
       border-bottom: 1px solid transparent;
-      /* overflow:visible lets the taller logo poke out at the top */
       overflow: visible;
       -webkit-transform: translateZ(0);
       transform: translateZ(0);
@@ -516,46 +516,47 @@ html:has(.deinequelle-design-root) {
     }
 
     .deinequelle-design-chrome #nav.scrolled {
-      background: rgba(250, 247, 242, 0.88);
+      background: rgba(250, 247, 242, 0.9);
       backdrop-filter: blur(22px);
       -webkit-backdrop-filter: blur(22px);
       border-bottom: 1px solid rgba(221, 209, 188, 0.6);
-      height: 68px;
+      height: 80px;
       box-shadow: 0 2px 28px rgba(28, 20, 16, 0.05);
     }
 
     /* ── Logo ──────────────────────────────────────────────────── */
     .deinequelle-design-chrome .nav-logo-wrap {
-      flex-shrink: 0;
+      flex: 0 0 auto;
       display: flex;
       align-items: center;
-      align-self: flex-start;
-      height: 130px;
-      margin-top: 15px;
+      align-self: center;
+      height: clamp(84px, 6.6vw, 102px);
+      margin-top: 0;
       transition:
-        height 0.55s cubic-bezier(0.16, 1, 0.3, 1),
-        margin-top 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+        height 0.55s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .deinequelle-design-chrome .nav-logo-link {
-      display: block;
+      display: flex;
+      align-items: center;
       height: 100%;
     }
 
     .deinequelle-design-chrome .nav-logo-img {
       height: 100%;
       width: auto;
+      max-width: none;
+      margin-top: 0;
       object-fit: contain;
-      object-position: left top;
-      /* subtle drop-shadow only on initial large state */
-      filter: drop-shadow(0 6px 18px rgba(28, 20, 16, 0.07));
+      object-position: left center;
+      filter: drop-shadow(0 4px 12px rgba(28, 20, 16, 0.06));
       transition:
         filter 0.55s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    /* Scrolled: logo shrinks to bar height */
+    /* Scrolled: logo stays comfortably inside the frosted bar */
     .deinequelle-design-chrome #nav.scrolled .nav-logo-wrap {
-      height: 58px;
+      height: 64px;
       margin-top: 0;
     }
 
@@ -567,8 +568,10 @@ html:has(.deinequelle-design-root) {
     .deinequelle-design-chrome .nav-links {
       display: flex;
       align-items: center;
-      gap: 2.8rem;
-      flex: 1;
+      justify-content: center;
+      gap: clamp(1rem, 1.8vw, 2.25rem);
+      flex: 1 1 auto;
+      min-width: 0;
     }
 
     /* ── CTA (far right) ───────────────────────────────────────── */
@@ -576,19 +579,18 @@ html:has(.deinequelle-design-root) {
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      padding: 0.58rem 0.58rem 0.58rem 1.35rem;
+      padding: 0.55rem 0.55rem 0.55rem 1.2rem;
       background: #ffffff;
       color: var(--text);
       border: 1px solid var(--sand);
       border-radius: 0;
       font-family: var(--f-b);
-      font-size: 0.68rem;
+      font-size: clamp(0.66rem, 0.72vw, 0.74rem);
       font-weight: 400;
       letter-spacing: 0.07em;
       text-transform: uppercase;
-      text-wrap: balance;
-      max-width: min(100%, 15rem);
-      flex-shrink: 0;
+      white-space: nowrap;
+      flex: 0 0 auto;
       transition:
         background 0.35s var(--ease),
         border-color 0.35s var(--ease),
@@ -642,22 +644,6 @@ html:has(.deinequelle-design-root) {
       white-space: nowrap;
     }
 
-    @media (min-width: 961px) and (max-width: 1180px) {
-      .deinequelle-design-chrome #nav {
-        gap: 2rem;
-        padding: 0 3rem;
-      }
-
-      .deinequelle-design-chrome .nav-links {
-        gap: 1.6rem;
-      }
-
-      .deinequelle-design-chrome .nav-cta-contact {
-        font-size: 0.62rem;
-        padding-left: 0.85rem;
-      }
-    }
-
     } /* end desktop nav */
 
     /* ── Hamburger (mobile only) ───────────────────────────────── */
@@ -705,26 +691,41 @@ html:has(.deinequelle-design-root) {
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
-      gap: 2rem;
+      justify-content: flex-start;
+      gap: clamp(0.85rem, 2.8vh, 1.85rem);
+      padding: calc(5.75rem + env(safe-area-inset-top, 0px)) 1.5rem calc(2.5rem + env(safe-area-inset-bottom, 0px));
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
       opacity: 0;
+      visibility: hidden;
       pointer-events: none;
-      transition: opacity 0.45s var(--ease);
+      transition: opacity 0.4s var(--ease), visibility 0.4s var(--ease);
     }
 
     .deinequelle-design-chrome #mob-overlay.open {
       opacity: 1;
+      visibility: visible;
       pointer-events: all;
     }
 
     .deinequelle-design-chrome .mob-link {
       font-family: var(--f-d);
-      font-size: clamp(1.96rem, 4.9vw, 2.66rem);
+      font-size: clamp(1.6rem, 5.2vw, 2.5rem);
       font-weight: 400;
       color: var(--text-mid);
+      flex-shrink: 0;
       opacity: 0;
       transform: translateY(22px);
-      transition: color 0.3s, opacity 0.55s var(--ease), transform 0.55s var(--ease);
+      transition: color 0.3s, opacity 0.5s var(--ease), transform 0.5s var(--ease);
+    }
+
+    .deinequelle-design-chrome .mob-link:first-child {
+      margin-top: auto;
+    }
+
+    .deinequelle-design-chrome .mob-link:last-child {
+      margin-bottom: auto;
     }
 
     .deinequelle-design-chrome #mob-overlay.open .mob-link {
@@ -750,6 +751,14 @@ html:has(.deinequelle-design-root) {
 
     .deinequelle-design-chrome #mob-overlay.open .mob-link:nth-child(5) {
       transition-delay: 0.29s;
+    }
+
+    .deinequelle-design-chrome #mob-overlay.open .mob-link:nth-child(6) {
+      transition-delay: 0.35s;
+    }
+
+    .deinequelle-design-chrome #mob-overlay.open .mob-link:nth-child(7) {
+      transition-delay: 0.41s;
     }
 
     .deinequelle-design-chrome .mob-link:hover {
@@ -782,6 +791,22 @@ html:has(.deinequelle-design-root) {
       font-size: 0.72rem;
       letter-spacing: 0.07em;
       text-transform: uppercase;
+    }
+
+    @media (max-height: 540px) {
+      .deinequelle-design-chrome #mob-overlay {
+        gap: 0.65rem;
+        padding-top: calc(4.75rem + env(safe-area-inset-top, 0px));
+        padding-bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
+      }
+
+      .deinequelle-design-chrome .mob-link {
+        font-size: clamp(1.25rem, 4.5vh, 1.65rem) !important;
+      }
+
+      .deinequelle-design-chrome .mob-link-booking {
+        padding: 0.55rem 1rem;
+      }
     }
 
     /* ═══════════════════════════════════════════════════════════════
@@ -4044,33 +4069,11 @@ html:has(.deinequelle-design-root) {
       }
     }
 
-    @media (max-width: 960px) {
-
-      .deinequelle-design-page {
-        --spread-h2-size: clamp(2.35rem, 8.5vw, 3.4rem);
-        --spread-h2-leading: 1.02;
-      }
-
-      /* Collapse links & CTA — show hamburger */
+    /* Unified tablet & mobile header (<= 1180px) */
+    @media (max-width: 1180px) {
       .deinequelle-design-chrome .nav-links,
       .deinequelle-design-chrome .nav-cta {
         display: none;
-      }
-
-      .deinequelle-design-chrome .nav-ham {
-        display: flex;
-      }
-
-      /* Logo fits inside the bar — no overhang above/below the nav */
-      .deinequelle-design-chrome .nav-logo-wrap {
-        height: 3.25rem;
-        margin-top: 0;
-        align-self: center;
-      }
-
-      .deinequelle-design-chrome #nav.scrolled .nav-logo-wrap {
-        height: 2.75rem;
-        margin-top: 0;
       }
 
       .deinequelle-design-chrome #nav {
@@ -4080,12 +4083,13 @@ html:has(.deinequelle-design-root) {
         right: 0;
         width: 100%;
         z-index: 9998;
-        padding: 0 2.5rem;
-        padding-top: env(safe-area-inset-top, 0);
-        height: calc(4.25rem + env(safe-area-inset-top, 0px));
-        gap: 0;
-        justify-content: space-between;
+        display: flex;
         align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0 clamp(1.15rem, 3.5vw, 2.5rem);
+        padding-top: env(safe-area-inset-top, 0px);
+        height: calc(5rem + env(safe-area-inset-top, 0px));
         overflow: hidden;
         background: var(--beige);
         backdrop-filter: blur(22px);
@@ -4094,10 +4098,76 @@ html:has(.deinequelle-design-root) {
         box-shadow: 0 2px 28px rgba(28, 20, 16, 0.05);
         -webkit-transform: translateZ(0);
         transform: translateZ(0);
+        transition:
+          background 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+          border-color 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+          height 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+          box-shadow 0.45s cubic-bezier(0.16, 1, 0.3, 1);
       }
 
       .deinequelle-design-chrome #nav.scrolled {
-        height: calc(3.75rem + env(safe-area-inset-top, 0px));
+        height: calc(4.25rem + env(safe-area-inset-top, 0px));
+        background: rgba(250, 247, 242, 0.92);
+        border-bottom-color: rgba(221, 209, 188, 0.6);
+        box-shadow: 0 2px 28px rgba(28, 20, 16, 0.05);
+      }
+
+      .deinequelle-design-chrome .nav-logo-wrap {
+        display: flex;
+        align-items: center;
+        align-self: center;
+        flex: 0 1 auto;
+        min-width: 0;
+        height: 4.15rem;
+        margin-top: 0;
+        transform: none;
+        transition: height 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .deinequelle-design-chrome #nav.scrolled .nav-logo-wrap {
+        height: 3.35rem;
+        margin-top: 0;
+        transform: none;
+      }
+
+      .deinequelle-design-chrome .nav-logo-link {
+        display: flex;
+        align-items: center;
+        height: 100%;
+        max-width: 100%;
+      }
+
+      .deinequelle-design-chrome .nav-logo-img {
+        height: 100%;
+        width: auto;
+        max-width: min(64vw, 14rem);
+        margin-top: 0;
+        object-fit: contain;
+        object-position: left center;
+        filter: none;
+      }
+
+      .deinequelle-design-chrome .nav-ham {
+        position: relative;
+        inset: auto;
+        transform: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex: 0 0 2.75rem;
+        width: 2.75rem;
+        height: 2.75rem;
+        padding: 0;
+        margin: 0 -0.45rem 0 0;
+        z-index: 2;
+      }
+    }
+
+    @media (max-width: 960px) {
+
+      .deinequelle-design-page {
+        --spread-h2-size: clamp(2.35rem, 8.5vw, 3.4rem);
+        --spread-h2-leading: 1.02;
       }
 
       .deinequelle-design-page .wrap {
@@ -4683,18 +4753,22 @@ html:has(.deinequelle-design-root) {
       }
 
       .deinequelle-design-chrome #nav {
-        padding: 0 1.8rem;
-        padding-top: env(safe-area-inset-top, 0);
+        padding: 0 1.25rem;
+        padding-top: env(safe-area-inset-top, 0px);
+        height: calc(4.25rem + env(safe-area-inset-top, 0px));
+      }
+
+      .deinequelle-design-chrome #nav.scrolled {
         height: calc(3.75rem + env(safe-area-inset-top, 0px));
       }
 
       .deinequelle-design-chrome .nav-logo-wrap {
-        height: 2.75rem;
+        height: 3.4rem;
         margin-top: 0;
       }
 
       .deinequelle-design-chrome #nav.scrolled .nav-logo-wrap {
-        height: 2.5rem;
+        height: 2.95rem;
         margin-top: 0;
       }
 
@@ -4835,12 +4909,12 @@ html:has(.deinequelle-design-root) {
 }
 
 .deinequelle-design-chrome .mob-link {
-  font-size: clamp(2.1rem, 9vw, 3.2rem);
+  font-size: clamp(1.6rem, 5.2vw, 2.5rem);
   letter-spacing: 0;
 }
 
 .deinequelle-design-chrome .mob-link-contact {
-  font-size: clamp(1.55rem, 6.8vw, 2.35rem);
+  font-size: clamp(1.35rem, 4.4vw, 2.05rem);
   line-height: 1.08;
   max-width: min(17.5rem, 86vw);
   text-wrap: balance;
@@ -5469,74 +5543,13 @@ html:has(.deinequelle-design-root) {
 
 /* Mobile lock-in for the entrance hero. Keep the approved desktop composition untouched. */
 @media (max-width: 759px) {
-  .deinequelle-design-chrome #nav {
-    position: fixed !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-    height: calc(3.9rem + env(safe-area-inset-top, 0px)) !important;
-    padding: 0 4.75rem 0 1.35rem !important;
-    padding-top: env(safe-area-inset-top, 0px) !important;
-    overflow: visible !important;
-    background: var(--beige) !important;
-  }
-
-  .deinequelle-design-chrome #nav.scrolled {
-    height: calc(3.7rem + env(safe-area-inset-top, 0px)) !important;
-  }
-
-  .deinequelle-design-chrome .nav-logo-wrap,
-  .deinequelle-design-chrome #nav.scrolled .nav-logo-wrap {
-    display: flex !important;
-    width: min(56vw, 14rem) !important;
-    height: 3rem !important;
-    max-height: 3rem !important;
-    margin-top: 0 !important;
-    align-self: center !important;
-    align-items: center !important;
-    overflow: visible !important;
-  }
-
-  .deinequelle-design-chrome .nav-logo-link {
-    display: flex !important;
-    align-items: center !important;
-    width: 100% !important;
-    height: 100% !important;
-    overflow: visible !important;
-  }
-
-  .deinequelle-design-chrome .nav-logo-img {
-    width: auto !important;
-    height: 200% !important;
-    max-width: 100% !important;
-    max-height: none !important;
-    margin-top: 14px !important;
-    object-fit: contain !important;
-    object-position: left center !important;
-  }
-
-  .deinequelle-design-chrome .nav-ham {
-    position: absolute !important;
-    top: 50% !important;
-    right: 1.35rem !important;
-    transform: translateY(-50%) !important;
-    width: 2.75rem;
-    height: 2.75rem;
-    flex: 0 0 2.75rem;
-    display: flex !important;
-    align-items: center;
-    justify-content: center;
-    margin: 0 !important;
-    z-index: 2;
-  }
-
   .deinequelle-design-page .hero-intro {
-    margin-top: calc(3.9rem + env(safe-area-inset-top, 0px)) !important;
-    min-height: calc(100svh - 3.9rem - env(safe-area-inset-top, 0px)) !important;
+    margin-top: calc(4.25rem + env(safe-area-inset-top, 0px)) !important;
+    min-height: calc(100svh - 4.25rem - env(safe-area-inset-top, 0px)) !important;
   }
 
   .deinequelle-design-page .hero-intro-type {
-    min-height: calc(100svh - 3.9rem - env(safe-area-inset-top, 0px)) !important;
+    min-height: calc(100svh - 4.25rem - env(safe-area-inset-top, 0px)) !important;
   }
 
   .deinequelle-design-page .hero-intro-composition {
@@ -5566,59 +5579,6 @@ html:has(.deinequelle-design-root) {
     font-weight: 500 !important;
     line-height: 0.82;
     letter-spacing: -0.07em;
-  }
-}
-
-/* Desktop logo alignment for the final horizontal mark. */
-@media (min-width: 961px) {
-  .deinequelle-design-chrome #nav {
-    height: 112px;
-    align-items: center;
-    overflow: visible;
-  }
-
-  .deinequelle-design-chrome #nav.scrolled {
-    height: 90px;
-  }
-
-  .deinequelle-design-chrome .nav-logo-wrap {
-    align-self: center;
-    height: 124px;
-    margin-top: 0;
-    align-items: center;
-    transform: translateY(18px);
-    position: relative;
-    z-index: 2;
-  }
-
-  .deinequelle-design-chrome .nav-logo-link {
-    display: flex;
-    align-items: center;
-    height: 100%;
-    overflow: visible;
-  }
-
-  .deinequelle-design-chrome .nav-logo-img {
-    height: 132%;
-    margin-top: -15px;
-    object-position: left center;
-  }
-
-  .deinequelle-design-chrome .nav-links {
-    gap: clamp(1.4rem, 2.2vw, 2.35rem);
-    transform: translateY(8px);
-    transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
-  }
-
-  .deinequelle-design-chrome #nav.scrolled .nav-logo-wrap {
-    height: 106px;
-    margin-top: 0;
-    transform: translateY(19px);
-  }
-
-  .deinequelle-design-chrome #nav.scrolled .nav-links,
-  .deinequelle-design-chrome #nav.scrolled .nav-cta-contact {
-    transform: translateY(8px);
   }
 }
 
@@ -6396,9 +6356,10 @@ html:has(.deinequelle-design-root) {
   }
 }
 
-/* Desktop readability pass: keep the refined layout, but give text more ink. */
-@media (min-width: 961px) {
+/* Desktop link readability pass: keep the refined layout, with crisp ink. */
+@media (min-width: 1181px) {
   .deinequelle-design-chrome .nav-links a {
+    font-size: clamp(0.84rem, 0.92vw, 0.98rem) !important;
     color: color-mix(in srgb, var(--text) 84%, var(--sage-dark) 16%) !important;
     font-weight: 500 !important;
   }
@@ -6407,6 +6368,10 @@ html:has(.deinequelle-design-root) {
   .deinequelle-design-chrome .nav-links .nav-link-contact {
     color: var(--text) !important;
   }
+}
+
+/* Desktop readability pass: keep the refined layout, but give text more ink. */
+@media (min-width: 961px) {
 
   .deinequelle-design-page #hero .hero-sub {
     color: color-mix(in srgb, var(--text) 88%, var(--sage-dark) 12%) !important;
