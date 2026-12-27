@@ -45,6 +45,8 @@
 }
 
 .heading em {
+  display: block;
+  margin-top: 0.08em;
   font-family: var(--f-display-script);
   font-style: normal;
   font-weight: 400;

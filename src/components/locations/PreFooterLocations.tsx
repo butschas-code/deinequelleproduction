@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { site } from "@/data/site";
 import styles from "./PreFooterLocations.module.css";
 
@@ -108,20 +109,22 @@ export function PreFooterLocations() {
           <div className={styles.headerCopy}>
             <p className={styles.kicker}>Kontakt &amp; Standorte</p>
             <h2 id="prefooter-locations-heading" className={styles.heading}>
-              DeineQuelle <em>in Adligenswil &amp; Luzern</em>
+              DeineQuelle
+              <br />
+              <em>in Adligenswil &amp; Luzern</em>
             </h2>
           </div>
 
           <div className={styles.contactStrip}>
             <div className={styles.contactLinks}>
-              <a href={`tel:${site.phoneTel}`} className={styles.contactLink}>
-                {site.phone}
-              </a>
               <a href={`mailto:${site.email}`} className={styles.contactLink}>
                 {site.email}
               </a>
             </div>
             <div className={styles.contactActions}>
+              <Link href="/kontakt" className={styles.actionSecondary}>
+                Kontakt
+              </Link>
               <a
                 href={site.whatsappUrl}
                 target="_blank"
