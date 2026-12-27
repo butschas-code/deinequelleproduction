@@ -10,6 +10,10 @@ const headings = {
   Sportkinesiologie: "Fragen zur Sport-Kinesiologie?",
 } as const;
 
+const descriptions: Partial<Record<ContactTopic, string>> = {
+  Yoga: "Ich beantworte deine Fragen gerne per WhatsApp.",
+};
+
 export type ContactTopic = keyof typeof headings;
 export type ContactTheme = "sage" | "wine" | "blue" | "warm";
 
@@ -20,15 +24,17 @@ type ContactChoicesProps = {
   description?: string;
   showIntro?: boolean;
   whatsappMessage?: string;
+  whatsappOnly?: boolean;
 };
 
 export function ContactChoices({
   topic,
   theme,
   heading = headings[topic],
-  description = "Ich beantworte deine Fragen gerne im Gespräch oder per WhatsApp.",
+  description = descriptions[topic] ?? "Ich beantworte deine Fragen gerne im Gespräch oder per WhatsApp.",
   showIntro = true,
   whatsappMessage,
+  whatsappOnly = topic === "Yoga",
 }: ContactChoicesProps) {
   const resolvedTheme =
     theme === "sage"
@@ -46,12 +52,16 @@ export function ContactChoices({
           <p className={styles.description}>{description}</p>
         </>
       )}
-      <div className={styles.actions}>
-        <ContactAction href={site.infoConversationHref} className={`${styles.button} ${styles.primary}`}>
-          <span className={styles.label}>Kostenfreies Infogespräch anfragen</span>
-          <span className={styles.arrow} aria-hidden="true">↗</span>
-        </ContactAction>
-        <span className={styles.or}>oder</span>
+      <div className={`${styles.actions}${whatsappOnly ? ` ${styles.actionsSingle}` : ""}`}>
+        {!whatsappOnly && (
+          <>
+            <ContactAction href={site.infoConversationHref} className={`${styles.button} ${styles.primary}`}>
+              <span className={styles.label}>Kostenfreies Infogespräch anfragen</span>
+              <span className={styles.arrow} aria-hidden="true">↗</span>
+            </ContactAction>
+            <span className={styles.or}>oder</span>
+          </>
+        )}
         <a href={whatsappHref} className={`${styles.button} ${styles.whatsapp}`} target="_blank" rel="noopener noreferrer">
           <WhatsAppIcon className={styles.icon} />
           <span className={styles.copy}>

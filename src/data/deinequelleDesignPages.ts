@@ -785,8 +785,9 @@ export const designPages = {
           "Freie Plätze, Online-Teilnahme und Anmeldung: info@deinequelle.com oder 076 413 80 50.",
         noteVariant: "callout",
         cta: {
-          label: "Kostenfreies Infogespräch",
-          href: site.infoConversationHref,
+          label: "Per WhatsApp schreiben",
+          href: site.whatsappUrl,
+          external: true,
           tone: "accent",
         },
       },

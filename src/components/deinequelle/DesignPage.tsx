@@ -24,20 +24,32 @@ const contactTopicsBySlug: Record<string, ContactTopic> = {
   "/leistungen/sport-kinesiologie": "Sportkinesiologie",
 };
 
-function WhatsappHeroButton() {
+function WhatsappHeroButton({
+  kicker = "Fragen & Buchung",
+  label = "direkt per WhatsApp",
+  className = "btn-whatsapp",
+}: {
+  kicker?: string;
+  label?: string;
+  className?: string;
+} = {}) {
   return (
     <a
       href={site.whatsappUrl}
-      className="btn-whatsapp"
+      className={className}
       target="_blank"
       rel="noopener noreferrer"
     >
       <WhatsAppIcon className="btn-whatsapp-icon" />
       <span className="btn-whatsapp-copy">
         <span className="btn-whatsapp-label">
-          <span className="btn-whatsapp-kicker">Fragen & Buchung</span>
-          {" "}
-          direkt per WhatsApp
+          {kicker ? (
+            <>
+              <span className="btn-whatsapp-kicker">{kicker}</span>
+              {" "}
+            </>
+          ) : null}
+          {label}
         </span>
         <span className="btn-whatsapp-phone">{site.phoneIntl}</span>
       </span>
@@ -588,17 +600,25 @@ function ContentSection({
         <p className="svc-lead reveal">{section.lead}</p>
         {splitBodyFullWidth ? null : proseBody}
         {section.cta ? (
-          <ContactAction
-            href={section.cta.href}
-            className={`btn btn-${buttonTone} reveal d3`}
-            target={section.cta.external ? "_blank" : undefined}
-            rel={section.cta.external ? "noopener noreferrer" : undefined}
-          >
-            {section.cta.label}
-            <span className="btn-icon" aria-hidden>
-              ↗
-            </span>
-          </ContactAction>
+          section.cta.href === site.whatsappUrl ? (
+            <WhatsappHeroButton
+              kicker=""
+              label={section.cta.label}
+              className="btn-whatsapp reveal d3"
+            />
+          ) : (
+            <ContactAction
+              href={section.cta.href}
+              className={`btn btn-${buttonTone} reveal d3`}
+              target={section.cta.external ? "_blank" : undefined}
+              rel={section.cta.external ? "noopener noreferrer" : undefined}
+            >
+              {section.cta.label}
+              <span className="btn-icon" aria-hidden>
+                ↗
+              </span>
+            </ContactAction>
+          )
         ) : null}
         {section.logos?.length ? (
           <div className="svc-logo-strip reveal d2" aria-label="Zertifizierungen">

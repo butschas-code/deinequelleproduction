@@ -69,6 +69,15 @@
   gap: 0.65rem;
 }
 
+.panel .actionsSingle {
+  grid-template-columns: minmax(0, max-content);
+}
+
+.panel .actionsSingle .whatsapp {
+  min-width: min(100%, 19rem);
+  padding-inline: 1.25rem;
+}
+
 .panel .button {
   display: flex;
   align-items: center;
