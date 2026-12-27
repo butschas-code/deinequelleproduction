@@ -918,7 +918,9 @@ export function DesignFooter() {
             <div className="footer-col contact-col">
               <h4>Kontakt</h4>
               <address>
-                <span className="footer-contact-brand">DeineQuelle · Claudia Dimmler</span>
+                <span className="footer-contact-brand">DeineQuelle</span>
+                Claudia Dimmler
+                <br />
                 {site.locations.adligenswil.street}
                 <br />
                 {site.locations.adligenswil.postalCode} {site.locations.adligenswil.locality}
