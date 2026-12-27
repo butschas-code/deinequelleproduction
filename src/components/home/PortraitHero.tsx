@@ -68,20 +68,39 @@ export function PortraitHero({ cover = false }: { cover?: boolean }) {
         </figure>
         <div className={styles.content}>
           <div className={styles.locations} aria-label="Praxisstandorte">
-            <p className={styles.locationLine}>
-              <strong>{site.locations.adligenswil.title}:</strong>{" "}
-              <span>{site.locations.adligenswil.formatted}, </span>
-              <a href={`tel:${site.locations.adligenswil.phoneTel}`} className={styles.locationPhone}>
-                {site.locations.adligenswil.phone}
-              </a>
-            </p>
-            <p className={styles.locationLine}>
-              <strong>{site.locations.luzern.title}:</strong>{" "}
-              <span>{site.locations.luzern.formatted}, </span>
-              <a href={`tel:${site.locations.luzern.phoneTel}`} className={styles.locationPhone}>
-                {site.locations.luzern.phone}
-              </a>
-            </p>
+            <div className={styles.locationItem}>
+              <p className={styles.locationHeading}>
+                <strong>{site.locations.adligenswil.label}</strong>{" "}
+                <span className={styles.locationDays}>({site.locations.adligenswil.days})</span>
+              </p>
+              <p className={styles.locationDetail}>
+                <span className={styles.locationNoWrap}>{site.locations.adligenswil.street},</span>{" "}
+                <span className={styles.locationNoWrap}>
+                  {site.locations.adligenswil.postalCode} {site.locations.adligenswil.locality}
+                </span>
+                <span className={styles.locationSep} aria-hidden="true"> · </span>
+                <a href={`tel:${site.locations.adligenswil.phoneTel}`} className={styles.locationPhone}>
+                  {site.locations.adligenswil.phone}
+                </a>
+              </p>
+            </div>
+            <div className={styles.locationItem}>
+              <p className={styles.locationHeading}>
+                <strong>{site.locations.luzern.label}</strong>{" "}
+                <span className={styles.locationDays}>({site.locations.luzern.days})</span>
+              </p>
+              <p className={styles.locationDetail}>
+                <span className={styles.locationNoWrap}>{site.locations.luzern.street},</span>{" "}
+                <span className={styles.locationNoWrap}>{site.locations.luzern.venue},</span>{" "}
+                <span className={styles.locationNoWrap}>
+                  {site.locations.luzern.postalCode} {site.locations.luzern.locality}
+                </span>
+                <span className={styles.locationSep} aria-hidden="true"> · </span>
+                <a href={`tel:${site.locations.luzern.phoneTel}`} className={styles.locationPhone}>
+                  {site.locations.luzern.phone}
+                </a>
+              </p>
+            </div>
           </div>
           <h1 id="portrait-hero-title" className={`hero-h1 ${styles.title}`}>
             <span>{portraitHero.titleOpening}</span>
