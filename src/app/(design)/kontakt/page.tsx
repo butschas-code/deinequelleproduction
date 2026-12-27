@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { ContactForm } from "@/components/contact/ContactForm";
 import { DesignChromePortal } from "@/components/deinequelle/DesignChromePortal";
 import { DesignFooter, DesignNav, Hero } from "@/components/deinequelle/DesignPage";
-import { LocationsShowcase } from "@/components/locations/LocationsShowcase";
 import type { DesignPageData } from "@/data/deinequelleDesignPages";
 import { site } from "@/data/site";
 export const metadata: Metadata = {
@@ -130,8 +129,6 @@ export default function KontaktPage() {
             </div>
           </div>
         </section>
-
-        <LocationsShowcase theme="sage" />
 
         <DesignFooter />
       </main>

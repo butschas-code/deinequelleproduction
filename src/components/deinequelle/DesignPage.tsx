@@ -15,6 +15,7 @@ import {
 } from "@/components/deinequelle/DisplayHeadingLines";
 import { YogaAudioPlayer } from "@/components/deinequelle/YogaAudioPlayer";
 import { LocationsShowcase } from "@/components/locations/LocationsShowcase";
+import { PreFooterLocations } from "@/components/locations/PreFooterLocations";
 
 export { DesignNav } from "@/components/deinequelle/DesignNav";
 
@@ -859,136 +860,94 @@ function FinalCta({ cta }: { cta?: DesignPageData["finalCta"] }) {
 
 export function DesignFooter() {
   return (
-    <footer>
-      <div className="footer-wrap">
-        <div className="footer-grid">
-          <div className="footer-col brand-col">
-            <img src={site.logo.src} alt="DeineQuelle Logo" className="footer-logo" />
-            <p className="footer-desc">
-              <em>Ganzheitliche Begleitung mit Kinesiologie und Yoga für Körper, Geist und Seele.</em>
-            </p>
-            <div className="footer-partner-logos">
-              <img src="/images/other/emr_zertifiziert_gs.svg" alt="EMR zertifiziert" className="partner-logo" />
-              <img
-                src="/images/other/Kinesuisse_Logo_Byline_rechts_Black_RGB.svg"
-                alt="KineSuisse Verband"
-                className="partner-logo partner-logo-wide"
-              />
-              <img
-                src="/images/other/OdA_KT_Label_DE_Diplom.webp"
-                alt="KT mit eidg. Diplom"
-                className="partner-logo partner-logo-square"
-              />
-              <img src="/images/other/css coin.webp" alt="CSS Coins" className="partner-logo" />
+    <>
+      <PreFooterLocations />
+      <footer>
+        <div className="footer-wrap">
+          <div className="footer-grid">
+            <div className="footer-col brand-col">
+              <img src={site.logo.src} alt="DeineQuelle Logo" className="footer-logo" />
+              <p className="footer-desc">
+                <em>Ganzheitliche Begleitung mit Kinesiologie und Yoga für Körper, Geist und Seele.</em>
+              </p>
+              <div className="footer-partner-logos">
+                <img src="/images/other/emr_zertifiziert_gs.svg" alt="EMR zertifiziert" className="partner-logo" />
+                <img
+                  src="/images/other/Kinesuisse_Logo_Byline_rechts_Black_RGB.svg"
+                  alt="KineSuisse Verband"
+                  className="partner-logo partner-logo-wide"
+                />
+                <img
+                  src="/images/other/OdA_KT_Label_DE_Diplom.webp"
+                  alt="KT mit eidg. Diplom"
+                  className="partner-logo partner-logo-square"
+                />
+                <img src="/images/other/css coin.webp" alt="CSS Coins" className="partner-logo" />
+              </div>
             </div>
-          </div>
-          <div className="footer-col links-col">
-            <h4>Navigation</h4>
-            <ul>
-              {designNavItems.map((item) => (
-                <li key={item.href}>
-                  <Link href={item.href}>{item.label}</Link>
+            <div className="footer-col links-col">
+              <h4>Navigation</h4>
+              <ul>
+                {designNavItems.map((item) => (
+                  <li key={item.href}>
+                    <Link href={item.href}>{item.label}</Link>
+                  </li>
+                ))}
+                <li>
+                  <Link href="/schlafprobleme">Schlafprobleme</Link>
                 </li>
-              ))}
-              <li>
-                <Link href="/schlafprobleme">Schlafprobleme</Link>
-              </li>
-              <li>
-                <Link href="/kontakt">Kontakt</Link>
-              </li>
-            </ul>
-          </div>
-          <div className="footer-col links-col">
-            <h4>Schwerpunkte</h4>
-            <ul>
-              <li>
-                <Link href="/schlafprobleme">Schlafprobleme</Link>
-              </li>
-              <li>
-                <Link href="/kinderwunsch">Kinderwunsch</Link>
-              </li>
-              <li>
-                <Link href="/zyklusbeschwerden">Zyklusbeschwerden</Link>
-              </li>
-              <li>
-                <Link href="/nackenschmerzen">Nackenschmerzen</Link>
-              </li>
-            </ul>
-          </div>
-          <div className="footer-col contact-col">
-            <h4>Kontakt</h4>
-            <address>
-              <span className="footer-contact-brand">DeineQuelle · Claudia Dimmler</span>
-              <span className="footer-location-block">
-                <strong>{site.locations.adligenswil.title}</strong>
-                <br />
-                {site.locations.adligenswil.street}
-                <br />
-                {site.locations.adligenswil.postalCode} {site.locations.adligenswil.locality}
-              </span>
-              <span className="footer-location-block">
-                <strong>{site.locations.luzern.title}</strong>
-                <br />
-                {site.locations.luzern.venue}
-                <br />
-                {site.locations.luzern.street}
-                <br />
-                {site.locations.luzern.postalCode} {site.locations.luzern.locality}
-              </span>
-              <span className="contact-methods">
-                <a href={`tel:${site.phoneTel}`}>{site.phone}</a>
-                <a href={`mailto:${site.email}`}>{site.email}</a>
-              </span>
-            </address>
-          </div>
-          <div className="footer-col map-col">
-            <h4>Standorte</h4>
-            <a
-              href={site.locations.luzern.mapsDirectionsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="footer-entrance-card"
-            >
-              <img
-                src={site.locations.luzern.image}
-                alt={site.locations.luzern.imageAlt}
-                loading="lazy"
-              />
-              <span className="footer-entrance-caption">
-                med&amp;motion Luzern (Do) ↗
-              </span>
-            </a>
-            <div className="footer-map-container">
-              <iframe
-                title="Karte: DeineQuelle, Adligenswil"
-                src={site.mapsEmbedUrl}
-                width="100%"
-                height="100%"
-                style={{ border: 0, borderRadius: 4 }}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
+                <li>
+                  <Link href="/kontakt">Kontakt</Link>
+                </li>
+                <li>
+                  <a
+                    href={site.bookingUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="footer-link-booking"
+                  >
+                    Termin buchen ↗
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div className="footer-col links-col">
+              <h4>Schwerpunkte</h4>
+              <ul>
+                <li>
+                  <Link href="/schlafprobleme">Schlafprobleme</Link>
+                </li>
+                <li>
+                  <Link href="/kinderwunsch">Kinderwunsch</Link>
+                </li>
+                <li>
+                  <Link href="/zyklusbeschwerden">Zyklusbeschwerden</Link>
+                </li>
+                <li>
+                  <Link href="/nackenschmerzen">Nackenschmerzen</Link>
+                </li>
+              </ul>
             </div>
           </div>
+          <div className="footer-bottom">
+            <p>&copy; 2026 DeineQuelle · Claudia Dimmler, Adligenswil &amp; Luzern. Alle Rechte vorbehalten.</p>
+            <p>
+              <Link href="/impressum">Impressum</Link> · <Link href="/datenschutz">Datenschutz</Link> · <Link href="/agb">AGB</Link>
+            </p>
+            <p className="footer-credit">
+              Diese Website wurde gestaltet und entwickelt von{" "}
+              <a
+                href="https://gustafsonmarketing.ch/de/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GustafsonMarketing.ch
+              </a>.
+            </p>
+          </div>
         </div>
-        <div className="footer-bottom">
-          <p>&copy; 2026 DeineQuelle · Claudia Dimmler, Adligenswil &amp; Luzern. Alle Rechte vorbehalten.</p>
-          <p>
-            <Link href="/impressum">Impressum</Link> · <Link href="/datenschutz">Datenschutz</Link> · <Link href="/agb">AGB</Link>
-          </p>
-          <p className="footer-credit">
-            Diese Website wurde gestaltet und entwickelt von{" "}
-            <a
-              href="https://gustafsonmarketing.ch/de/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              GustafsonMarketing.ch
-            </a>.
-          </p>
-        </div>
-      </div>
-    </footer>
+      </footer>
+    </>
   );
 }
 

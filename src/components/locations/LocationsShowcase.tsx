@@ -101,10 +101,7 @@ export function LocationsShowcase({
 }: LocationsShowcaseProps) {
   const items: LocationItem[] =
     variant === "luzern"
-      ? [
-          { ...site.locations.luzern, featured: true },
-          { ...site.locations.adligenswil },
-        ]
+      ? [{ ...site.locations.luzern, featured: true }]
       : [
           { ...site.locations.adligenswil },
           { ...site.locations.luzern },
@@ -130,7 +127,7 @@ export function LocationsShowcase({
           </h2>
           {lead ? <p className={styles.lead}>{lead}</p> : null}
         </div>
-        <div className={styles.grid}>
+        <div className={`${styles.grid}${variant === "luzern" ? ` ${styles.gridSingle}` : ""}`}>
           {items.map((loc) => (
             <LocationCard key={loc.id} loc={loc} />
           ))}
