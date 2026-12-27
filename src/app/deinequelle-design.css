@@ -3171,6 +3171,7 @@ html:has(.deinequelle-design-root) {
     .deinequelle-design-page .svc-prose-block .btn-whatsapp {
       align-self: flex-start;
       margin-top: 3.2rem;
+      margin-bottom: 1.8rem;
     }
 
     /* ═══════════════════════════════════════════════════════════════
