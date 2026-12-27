@@ -896,19 +896,6 @@ export function DesignFooter() {
                 <li>
                   <Link href="/schlafprobleme">Schlafprobleme</Link>
                 </li>
-                <li>
-                  <Link href="/kontakt">Kontakt</Link>
-                </li>
-                <li>
-                  <a
-                    href={site.bookingUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="footer-link-booking"
-                  >
-                    Termin buchen ↗
-                  </a>
-                </li>
               </ul>
             </div>
             <div className="footer-col links-col">
@@ -925,6 +912,33 @@ export function DesignFooter() {
                 </li>
                 <li>
                   <Link href="/nackenschmerzen">Nackenschmerzen</Link>
+                </li>
+              </ul>
+            </div>
+            <div className="footer-col contact-col">
+              <h4>Kontakt</h4>
+              <address>
+                <span className="footer-contact-brand">DeineQuelle · Claudia Dimmler</span>
+                {site.locations.adligenswil.street}
+                <br />
+                {site.locations.adligenswil.postalCode} {site.locations.adligenswil.locality}
+                <span className="contact-methods">
+                  <a href={`tel:${site.phoneTel}`}>{site.phone}</a>
+                </span>
+              </address>
+              <ul className="footer-contact-links">
+                <li>
+                  <Link href="/kontakt">Kontakt</Link>
+                </li>
+                <li>
+                  <a
+                    href={site.bookingUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="footer-link-booking"
+                  >
+                    Termin buchen ↗
+                  </a>
                 </li>
               </ul>
             </div>

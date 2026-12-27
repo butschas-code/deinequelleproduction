@@ -3848,8 +3848,8 @@ html:has(.deinequelle-design-root) {
 
     .deinequelle-design-page .footer-grid {
       display: grid;
-      grid-template-columns: 1.35fr 0.85fr 0.85fr;
-      gap: clamp(2.5rem, 5vw, 4.5rem);
+      grid-template-columns: 1.3fr 0.8fr 0.8fr 1fr;
+      gap: clamp(2.25rem, 4vw, 3.75rem);
       margin-bottom: 4.5rem;
     }
 
@@ -3947,6 +3947,10 @@ html:has(.deinequelle-design-root) {
     .deinequelle-design-page .footer-col ul .footer-link-booking {
       color: var(--accent-dark);
       font-weight: 500;
+    }
+
+    .deinequelle-design-page .footer-contact-links {
+      margin-top: 1.25rem;
     }
 
     .deinequelle-design-page .praxis-address-list {
