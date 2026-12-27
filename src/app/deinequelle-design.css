@@ -193,14 +193,28 @@ html:has(.deinequelle-design-root) {
   border-color: rgba(123, 99, 71, 0.5);
 }
 
-.deinequelle-design-page .dq-contact-address {
+.deinequelle-design-page .dq-contact-addresses {
   margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.deinequelle-design-page .dq-contact-address {
+  margin-top: 0;
   color: var(--text-mid);
-  line-height: 1.85;
+  line-height: 1.75;
+  font-style: normal;
 }
 
 .deinequelle-design-page .dq-contact-address a {
   color: var(--accent-dark);
+}
+
+@media (max-width: 640px) {
+  .deinequelle-design-page .dq-contact-addresses {
+    grid-template-columns: 1fr;
+  }
 }
 
 .deinequelle-design-page .dq-form {
@@ -3935,11 +3949,136 @@ html:has(.deinequelle-design-root) {
     }
 
     .deinequelle-design-page .footer-contact-brand {
+      display: block;
       font-size: 0.78rem;
       font-weight: 500;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--text-light);
+      margin-bottom: 0.85rem;
+    }
+
+    .deinequelle-design-page .footer-location-block {
+      display: block;
+      line-height: 1.6;
+      margin-bottom: 0.95rem;
+    }
+
+    .deinequelle-design-page .footer-location-block strong {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .deinequelle-design-page .footer-entrance-card {
+      position: relative;
+      display: block;
+      aspect-ratio: 16 / 9;
+      margin-bottom: 0.85rem;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 4px 18px rgba(28, 20, 16, 0.06);
+      text-decoration: none;
+    }
+
+    .deinequelle-design-page .footer-entrance-card img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s var(--ease);
+    }
+
+    .deinequelle-design-page .footer-entrance-card:hover img {
+      transform: scale(1.03);
+    }
+
+    .deinequelle-design-page .footer-entrance-caption {
+      position: absolute;
+      inset-inline: 0;
+      bottom: 0;
+      padding: 0.45rem 0.65rem;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      color: #fff;
+      background: linear-gradient(to top, rgba(22, 37, 23, 0.82), transparent);
+    }
+
+    .deinequelle-design-page .praxis-locations-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .deinequelle-design-page .praxis-location-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+    }
+
+    .deinequelle-design-page .praxis-location-media {
+      display: block;
+      aspect-ratio: 4 / 3;
+      width: 100%;
+      overflow: hidden;
+      border: 1px solid rgba(46, 74, 46, 0.16);
+      background: rgba(233, 240, 230, 0.5);
+    }
+
+    .deinequelle-design-page .praxis-location-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .deinequelle-design-page .praxis-location-placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--sage-dark);
+      border-style: dashed;
+      background: repeating-linear-gradient(
+        -45deg,
+        rgba(255, 255, 255, 0.3),
+        rgba(255, 255, 255, 0.3) 8px,
+        transparent 8px,
+        transparent 16px
+      ), rgba(233, 240, 230, 0.65);
+    }
+
+    .deinequelle-design-page .praxis-location-card address {
+      font-style: normal;
+      line-height: 1.7;
+    }
+
+    .deinequelle-design-page .praxis-location-card a {
+      color: var(--accent-dark);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .deinequelle-design-page .praxis-location-note {
+      display: inline-block;
+      margin-top: 0.2rem;
+      font-size: 0.9rem;
+      color: var(--text-mid);
+    }
+
+    .deinequelle-design-page .praxis-location-link {
+      display: inline-block;
+      margin-top: 0.2rem;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 720px) {
+      .deinequelle-design-page .praxis-locations-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     .deinequelle-design-page .contact-methods {
@@ -3960,7 +4099,7 @@ html:has(.deinequelle-design-root) {
     }
 
     .deinequelle-design-page .footer-map-container {
-      height: clamp(220px, 24vw, 280px);
+      height: clamp(160px, 16vw, 195px);
       width: 100%;
       border-radius: 6px;
       overflow: hidden;

@@ -4,7 +4,7 @@ import { designPages } from "@/data/deinequelleDesignPages";
 export const metadata: Metadata = {
   title: "Sport-Kinesiologie",
   description:
-    "Sport-Kinesiologie in Adligenswil: Leistungsfähigkeit, Trainingsoptimierung, Wettkampfvorbereitung, Rekonvaleszenz und ganzheitliches Stressmanagement.",
+    "Sport-Kinesiologie in Luzern (med&motion, Do) und Adligenswil (Mo/Di/Mi): Leistungsfähigkeit, Trainingsoptimierung, Wettkampfvorbereitung, Rekonvaleszenz und ganzheitliches Stressmanagement.",
 };
 
 export default function SportKinesiologiePage() {

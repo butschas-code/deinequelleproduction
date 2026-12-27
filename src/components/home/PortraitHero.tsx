@@ -67,6 +67,22 @@ export function PortraitHero({ cover = false }: { cover?: boolean }) {
           </figcaption>
         </figure>
         <div className={styles.content}>
+          <div className={styles.locations} aria-label="Praxisstandorte">
+            <p className={styles.locationLine}>
+              <strong>{site.locations.adligenswil.title}:</strong>{" "}
+              <span>{site.locations.adligenswil.formatted}, </span>
+              <a href={`tel:${site.locations.adligenswil.phoneTel}`} className={styles.locationPhone}>
+                {site.locations.adligenswil.phone}
+              </a>
+            </p>
+            <p className={styles.locationLine}>
+              <strong>{site.locations.luzern.title}:</strong>{" "}
+              <span>{site.locations.luzern.formatted}, </span>
+              <a href={`tel:${site.locations.luzern.phoneTel}`} className={styles.locationPhone}>
+                {site.locations.luzern.phone}
+              </a>
+            </p>
+          </div>
           <h1 id="portrait-hero-title" className={`hero-h1 ${styles.title}`}>
             <span>{portraitHero.titleOpening}</span>
             <em>{portraitHero.titleContinuation[0]}<br />{portraitHero.titleContinuation[1]}</em>

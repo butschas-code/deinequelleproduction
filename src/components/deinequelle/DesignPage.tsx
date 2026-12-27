@@ -14,6 +14,7 @@ import {
   DisplayHeadingLines,
 } from "@/components/deinequelle/DisplayHeadingLines";
 import { YogaAudioPlayer } from "@/components/deinequelle/YogaAudioPlayer";
+import { LocationsShowcase } from "@/components/locations/LocationsShowcase";
 
 export { DesignNav } from "@/components/deinequelle/DesignNav";
 
@@ -917,14 +918,23 @@ export function DesignFooter() {
           <div className="footer-col contact-col">
             <h4>Kontakt</h4>
             <address>
-              <span className="footer-contact-brand">DeineQuelle</span>
-              <br />
-              Claudia Dimmler
-              <br />
-              Meggerstrasse 4a
-              <br />
-              6043 Adligenswil
-              <br />
+              <span className="footer-contact-brand">DeineQuelle · Claudia Dimmler</span>
+              <span className="footer-location-block">
+                <strong>{site.locations.adligenswil.title}</strong>
+                <br />
+                {site.locations.adligenswil.street}
+                <br />
+                {site.locations.adligenswil.postalCode} {site.locations.adligenswil.locality}
+              </span>
+              <span className="footer-location-block">
+                <strong>{site.locations.luzern.title}</strong>
+                <br />
+                {site.locations.luzern.venue}
+                <br />
+                {site.locations.luzern.street}
+                <br />
+                {site.locations.luzern.postalCode} {site.locations.luzern.locality}
+              </span>
               <span className="contact-methods">
                 <a href={`tel:${site.phoneTel}`}>{site.phone}</a>
                 <a href={`mailto:${site.email}`}>{site.email}</a>
@@ -932,7 +942,22 @@ export function DesignFooter() {
             </address>
           </div>
           <div className="footer-col map-col">
-            <h4>Standort</h4>
+            <h4>Standorte</h4>
+            <a
+              href={site.locations.luzern.mapsDirectionsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-entrance-card"
+            >
+              <img
+                src={site.locations.luzern.image}
+                alt={site.locations.luzern.imageAlt}
+                loading="lazy"
+              />
+              <span className="footer-entrance-caption">
+                med&amp;motion Luzern (Do) ↗
+              </span>
+            </a>
             <div className="footer-map-container">
               <iframe
                 title="Karte: DeineQuelle, Adligenswil"
@@ -947,7 +972,7 @@ export function DesignFooter() {
           </div>
         </div>
         <div className="footer-bottom">
-          <p>&copy; 2026 DeineQuelle · Claudia Dimmler, Adligenswil. Alle Rechte vorbehalten.</p>
+          <p>&copy; 2026 DeineQuelle · Claudia Dimmler, Adligenswil &amp; Luzern. Alle Rechte vorbehalten.</p>
           <p>
             <Link href="/impressum">Impressum</Link> · <Link href="/datenschutz">Datenschutz</Link> · <Link href="/agb">AGB</Link>
           </p>
@@ -996,6 +1021,9 @@ export function DesignPage({ page }: { page: DesignPageData }) {
             </div>
           ))}
           <Process process={page.process} />
+          {page.locationShowcase ? (
+            <LocationsShowcase variant={page.locationShowcase} theme="light" />
+          ) : null}
           <FinalCta cta={page.finalCta} />
         </div>
         <DesignFooter />

@@ -61,6 +61,40 @@
   padding-bottom: 34px;
 }
 
+.locations {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  max-width: 34rem;
+  margin: 0 0 1.4rem;
+  padding: 0.1rem 0 0.1rem 0.9rem;
+  border-left: 2px solid color-mix(in srgb, var(--sage-dark) 36%, transparent);
+  color: var(--sage-dark);
+  font-size: 0.84rem;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+.locationLine {
+  margin: 0;
+}
+
+.locationLine strong {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.locationPhone {
+  color: inherit;
+  white-space: nowrap;
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--sage-dark) 30%, transparent);
+}
+
+.locationPhone:hover {
+  border-bottom-color: currentColor;
+}
+
 .preview .hero .title {
   max-width: 17ch;
   margin: 0;
@@ -217,7 +251,7 @@
   .coverPreview .inner {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     min-height: 100svh;
-    padding-block: 144px 58px;
+    padding-block: 126px 48px;
   }
 
   .coverPreview .portrait {
@@ -290,6 +324,20 @@
   }
 
   .coverPreview .content {
+    padding-top: 20px;
+    text-align: center;
+  }
+
+  .coverPreview .locations {
+    max-width: 24rem;
+    margin: 0 auto 1.35rem;
+    padding: 0.65rem 0;
+    border-left: 0;
+    border-top: 1px solid color-mix(in srgb, var(--sage-dark) 22%, transparent);
+    border-bottom: 1px solid color-mix(in srgb, var(--sage-dark) 22%, transparent);
+    font-size: 0.78rem;
+    line-height: 1.45;
+    gap: 0.45rem;
     text-align: center;
   }
 

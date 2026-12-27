@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import { ContactForm } from "@/components/contact/ContactForm";
 import { DesignChromePortal } from "@/components/deinequelle/DesignChromePortal";
 import { DesignFooter, DesignNav, Hero } from "@/components/deinequelle/DesignPage";
+import { LocationsShowcase } from "@/components/locations/LocationsShowcase";
 import type { DesignPageData } from "@/data/deinequelleDesignPages";
 import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "Kontakt · Lass uns ins Gespräch kommen",
   description:
-    "Kontakt zu DeineQuelle in Adligenswil: Termin buchen, E-Mail senden, anrufen, WhatsApp schreiben oder Kontaktformular nutzen.",
+    "Kontakt zu DeineQuelle in Adligenswil und Luzern (med&motion): Termin buchen, E-Mail senden, anrufen, WhatsApp schreiben oder Kontaktformular nutzen.",
 };
 
 const contactHero: DesignPageData = {
@@ -95,17 +96,32 @@ export default function KontaktPage() {
                     </article>
                   ))}
                 </div>
-                <address className="dq-contact-address">
-                  <strong>DeineQuelle · Claudia Dimmler</strong>
-                  <br />
-                  {site.address.street}
-                  <br />
-                  {site.address.postalCode} {site.address.locality}
-                  <br />
-                  <a href={`tel:${site.phoneTel}`}>{site.phone}</a>
-                  <br />
-                  <a href={`mailto:${site.email}`}>{site.email}</a>
-                </address>
+                <div className="dq-contact-addresses">
+                  <address className="dq-contact-address">
+                    <strong>{site.locations.adligenswil.title}</strong>
+                    <br />
+                    {site.locations.adligenswil.venue}
+                    <br />
+                    {site.locations.adligenswil.street}
+                    <br />
+                    {site.locations.adligenswil.postalCode} {site.locations.adligenswil.locality}
+                    <br />
+                    <a href={`tel:${site.locations.adligenswil.phoneTel}`}>{site.locations.adligenswil.phone}</a>
+                  </address>
+                  <address className="dq-contact-address">
+                    <strong>{site.locations.luzern.title}</strong>
+                    <br />
+                    {site.locations.luzern.venue}
+                    <br />
+                    {site.locations.luzern.street}
+                    <br />
+                    {site.locations.luzern.postalCode} {site.locations.luzern.locality}
+                    <br />
+                    <a href={`tel:${site.locations.luzern.phoneTel}`}>{site.locations.luzern.phone}</a>
+                    <br />
+                    <a href={`mailto:${site.email}`}>{site.email}</a>
+                  </address>
+                </div>
               </div>
 
               <div className="reveal d1">
@@ -114,6 +130,8 @@ export default function KontaktPage() {
             </div>
           </div>
         </section>
+
+        <LocationsShowcase theme="sage" />
 
         <DesignFooter />
       </main>

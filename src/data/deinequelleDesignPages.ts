@@ -136,6 +136,7 @@ export type DesignPageData = {
     }[];
   };
   guideAfterSectionId?: string;
+  locationShowcase?: "both" | "luzern";
   guideRows?: {
     number: string;
     category: string;
@@ -912,6 +913,7 @@ export const designPages = {
         ],
       },
     ],
+    locationShowcase: "luzern",
     process: {
       title: "In 3 Schritten",
       emphasis: "zu mehr\nStabilität",
