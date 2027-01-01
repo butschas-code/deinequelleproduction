@@ -40,3 +40,4 @@ git push origin main
 ```
 
 Vercel deploys that repo automatically. Do **not** use `npx vercel deploy --prod` from this machine — the local `.vercel` link points at a separate `deinequelle.com` project, not the client production URL.
+ updated
