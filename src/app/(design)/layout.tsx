@@ -1,9 +1,11 @@
+// Keep first: production CSS order follows import order, and this file's reset
+// must load before the component CSS modules or it wipes their margin/padding.
+import "../deinequelle-design.css";
 import { InfoConversationDialog } from "@/components/contact/InfoConversationDialog";
 import { Jost } from "next/font/google";
 import { DesignRouteTransition } from "@/components/deinequelle/DesignRouteTransition";
 import { DeineQuelleDesignRuntime } from "@/components/home/DeineQuelleDesignRuntime";
 import { ScrollToTopButton } from "@/components/ScrollToTopButton";
-import "../deinequelle-design.css";
 
 const jost = Jost({
   subsets: ["latin"],
