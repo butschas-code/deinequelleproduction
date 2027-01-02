@@ -45,7 +45,7 @@ export function TopicLandingPage({ data }: TopicLandingPageProps) {
             whatsappMessage={data.whatsappMessage}
           />
 
-          <MethodSection id={data.id} data={data.method} />
+          {data.method ? <MethodSection id={data.id} data={data.method} /> : null}
 
           <ClaudiaProfileSection id={data.id} data={data.profile} />
 

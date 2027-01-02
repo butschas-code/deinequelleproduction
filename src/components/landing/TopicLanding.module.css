@@ -187,8 +187,8 @@
 }
 
 .landing .stepsContact {
-  max-width: 42rem;
-  margin: 1.25rem auto 0;
+  max-width: 48rem;
+  margin: 1.5rem auto 0;
 }
 
 .landing .steps li {
@@ -341,9 +341,9 @@
   background: linear-gradient(
     90deg,
     var(--surface-hero) 0%,
-    var(--profile-fade-96) 27%,
-    var(--profile-fade-86) 42%,
-    transparent 58%
+    var(--profile-fade-96) 38%,
+    var(--profile-fade-86) 52%,
+    transparent 68%
   );
   content: "";
 }
@@ -363,14 +363,30 @@
 }
 
 .landing .profileCopy {
-  width: 50%;
-  max-width: 36rem;
+  width: 55%;
+  max-width: 40rem;
   padding-right: clamp(1.25rem, 4vw, 3.5rem);
 }
 
-.landing .profileCopy > p {
-  margin-top: 0.85rem;
+.landing .profileEyebrow {
+  margin-bottom: 0.75rem;
+  color: var(--accent);
+  font-size: 0.7825rem;
+  font-weight: 500;
+  letter-spacing: 0.105em;
+  text-transform: uppercase;
+}
+
+.landing .profileStory {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1.15rem;
   color: var(--muted);
+}
+
+.landing .profileClosing {
+  color: var(--ink);
+  font-weight: 500;
 }
 
 .landing .credentials {
@@ -561,6 +577,16 @@
   color: var(--muted);
 }
 
+.landing .faqBlock + .faqBlock {
+  margin-top: 0.35rem;
+}
+
+.landing .faqBlockHeading {
+  padding-bottom: 0.25rem !important;
+  color: var(--ink) !important;
+  font-weight: 600;
+}
+
 .landing .faqList a {
   color: var(--accent);
   font-weight: 500;
@@ -574,7 +600,7 @@
 }
 
 .landing .finalContact {
-  max-width: 42rem;
+  max-width: 48rem;
 }
 
 .landing .medicalNote {

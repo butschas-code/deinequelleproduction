@@ -911,7 +911,7 @@ export function DesignFooter() {
                   <Link href="/zyklusbeschwerden">Zyklusbeschwerden</Link>
                 </li>
                 <li>
-                  <Link href="/nackenschmerzen">Nackenschmerzen</Link>
+                  <Link href="/verspannungen-nackenschmerzen">Verspannungen &amp; Nackenschmerzen</Link>
                 </li>
               </ul>
             </div>

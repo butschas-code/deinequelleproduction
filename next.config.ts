@@ -66,6 +66,16 @@ const nextConfig: NextConfig = {
         destination: "/kontakt",
         statusCode: 301,
       },
+      {
+        source: "/nackenschmerzen",
+        destination: "/verspannungen-nackenschmerzen",
+        statusCode: 301,
+      },
+      {
+        source: "/nackenschmerzen/",
+        destination: "/verspannungen-nackenschmerzen",
+        statusCode: 301,
+      },
     ];
   },
 };

@@ -1,4 +1,4 @@
-import { ContactAction } from "./ContactAction";
+import Link from "next/link";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 import { site } from "@/data/site";
 import styles from "./ContactChoices.module.css";
@@ -11,7 +11,7 @@ const headings = {
 } as const;
 
 const descriptions: Partial<Record<ContactTopic, string>> = {
-  Yoga: "Ich beantworte deine Fragen gerne per WhatsApp.",
+  Yoga: "Ich beantworte deine Fragen gerne über das Kontaktformular oder per WhatsApp.",
 };
 
 export type ContactTopic = keyof typeof headings;
@@ -24,17 +24,17 @@ type ContactChoicesProps = {
   description?: string;
   showIntro?: boolean;
   whatsappMessage?: string;
-  whatsappOnly?: boolean;
+  includeBooking?: boolean;
 };
 
 export function ContactChoices({
   topic,
   theme,
   heading = headings[topic],
-  description = descriptions[topic] ?? "Ich beantworte deine Fragen gerne im Gespräch oder per WhatsApp.",
+  description = descriptions[topic] ?? "Ich beantworte deine Fragen gerne im Gespräch, über das Kontaktformular oder per WhatsApp.",
   showIntro = true,
   whatsappMessage,
-  whatsappOnly = topic === "Yoga",
+  includeBooking = topic !== "Yoga",
 }: ContactChoicesProps) {
   const resolvedTheme =
     theme === "sage"
@@ -52,23 +52,24 @@ export function ContactChoices({
           <p className={styles.description}>{description}</p>
         </>
       )}
-      <div className={`${styles.actions}${whatsappOnly ? ` ${styles.actionsSingle}` : ""}`}>
-        {!whatsappOnly && (
-          <>
-            <ContactAction href={site.infoConversationHref} className={`${styles.button} ${styles.primary}`}>
-              <span className={styles.label}>Kostenfreies Infogespräch anfragen</span>
-              <span className={styles.arrow} aria-hidden="true">↗</span>
-            </ContactAction>
-            <span className={styles.or}>oder</span>
-          </>
-        )}
+      <div className={`${styles.actions}${!includeBooking ? ` ${styles.actionsTwo}` : ""}`}>
+        <Link href="/kontakt" className={`${styles.button} ${styles.primary}`}>
+          <span className={styles.label}>Kontaktformular</span>
+          <span className={styles.arrow} aria-hidden="true">↗</span>
+        </Link>
         <a href={whatsappHref} className={`${styles.button} ${styles.whatsapp}`} target="_blank" rel="noopener noreferrer">
           <WhatsAppIcon className={styles.icon} />
           <span className={styles.copy}>
-            <span className={styles.label}>Per WhatsApp schreiben</span>
+            <span className={styles.label}>WhatsApp-Nachricht</span>
             <span className={styles.phone}>{site.phoneIntl}</span>
           </span>
         </a>
+        {includeBooking && (
+          <a href={site.bookingUrl} className={`${styles.button} ${styles.booking}`} target="_blank" rel="noopener noreferrer">
+            <span className={styles.label}>Online Termin buchen</span>
+            <span className={styles.arrow} aria-hidden="true">↗</span>
+          </a>
+        )}
       </div>
     </div>
   );

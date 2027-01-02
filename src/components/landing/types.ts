@@ -4,16 +4,26 @@ export type LandingTheme = "sage" | "wine" | "warm" | "blue";
 
 export type LandingStepItem = {
   title: string;
+  text: string | string[];
+};
+
+export type LandingFaqLink = {
+  href: string;
+  label: string;
+  external?: boolean;
+};
+
+export type LandingFaqBlock = {
+  heading?: string;
   text: string;
+  link?: LandingFaqLink;
 };
 
 export type LandingFaqItem = {
   question: string;
-  answer: string;
-  link?: {
-    href: string;
-    label: string;
-  };
+  answer?: string;
+  link?: LandingFaqLink;
+  blocks?: LandingFaqBlock[];
 };
 
 export type LandingHeroData = {
@@ -52,12 +62,14 @@ export type LandingProfileCredential = {
 };
 
 export type LandingProfileData = {
+  eyebrow?: string;
   heading: string;
-  bio: string;
+  paragraphs: string[];
+  closing?: string;
   desktopImage: string;
   mobileImage: string;
   imageAlt: string;
-  credentials: LandingProfileCredential[];
+  credentials?: LandingProfileCredential[];
 };
 
 export type LandingLearnMoreData = {
@@ -85,7 +97,7 @@ export type TopicLandingData = {
   conversationStepsHeading?: string;
   conversationStepsContactHeading?: string;
   conversationSteps: LandingStepItem[];
-  method: LandingMethodData;
+  method?: LandingMethodData;
   profile: LandingProfileData;
   learnMore?: LandingLearnMoreData;
   faqHeading?: string;

@@ -35,7 +35,11 @@ export function StepsSection({
               </span>
               <div>
                 <h3>{title}</h3>
-                <p>{text}</p>
+                {Array.isArray(text) ? (
+                  text.map((paragraph) => <p key={paragraph}>{paragraph}</p>)
+                ) : (
+                  <p>{text}</p>
+                )}
               </div>
             </li>
           ))}

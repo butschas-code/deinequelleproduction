@@ -25,16 +25,24 @@ export function ClaudiaProfileSection({ id, data }: ClaudiaProfileSectionProps) 
       </picture>
       <div className={`${styles.container} ${styles.profileInner}`}>
         <div className={styles.profileCopy}>
+          {data.eyebrow ? <p className={styles.profileEyebrow}>{data.eyebrow}</p> : null}
           <h2 id={headingId}>{data.heading}</h2>
-          <p>{data.bio}</p>
-          <dl className={styles.credentials}>
-            {data.credentials.map(({ label, value }) => (
-              <div key={label}>
-                <dt>{label}</dt>
-                <dd>{value}</dd>
-              </div>
+          <div className={styles.profileStory}>
+            {data.paragraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
             ))}
-          </dl>
+            {data.closing ? <p className={styles.profileClosing}>{data.closing}</p> : null}
+          </div>
+          {data.credentials && data.credentials.length > 0 ? (
+            <dl className={styles.credentials}>
+              {data.credentials.map(({ label, value }) => (
+                <div key={label}>
+                  <dt>{label}</dt>
+                  <dd>{value}</dd>
+                </div>
+              ))}
+            </dl>
+          ) : null}
         </div>
       </div>
     </section>
