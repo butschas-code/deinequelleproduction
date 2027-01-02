@@ -31,17 +31,14 @@ export function MethodSection({ id, data }: MethodSectionProps) {
           <h3 id={stepsHeadingId} className={styles.methodIntro}>
             {data.stepsHeading ?? "So arbeiten wir gemeinsam"}
           </h3>
-          <ol className={styles.methodList} aria-labelledby={stepsHeadingId}>
-            {data.steps.map(({ title, text }, index) => (
+          <ul className={styles.methodList} role="list" aria-labelledby={stepsHeadingId}>
+            {data.steps.map(({ title, text }) => (
               <li key={title}>
-                <span className={styles.methodStepIndex} aria-hidden="true">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
                 <h4>{title}</h4>
                 <p>{text}</p>
               </li>
             ))}
-          </ol>
+          </ul>
         </div>
       </div>
     </section>
