@@ -3932,16 +3932,18 @@ html:has(.deinequelle-design-root) {
 
     .deinequelle-design-page .footer-col ul a,
     .deinequelle-design-page .footer-col ul button[data-info-conversation] {
+      display: inline-block;
       font-size: 0.96rem;
+      line-height: 1.35;
       color: var(--text-mid);
-      transition: color 0.3s var(--ease), padding-left 0.3s var(--ease);
+      transition: color 0.3s var(--ease), transform 0.3s var(--ease);
       text-align: left;
     }
 
     .deinequelle-design-page .footer-col ul a:hover,
     .deinequelle-design-page .footer-col ul button[data-info-conversation]:hover {
       color: var(--text);
-      padding-left: 4px;
+      transform: translateX(4px);
     }
 
     .deinequelle-design-page .footer-col ul .footer-link-booking {
