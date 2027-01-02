@@ -63,6 +63,7 @@ export function ContactChoices({
             <span className={styles.label}>Fragen direkt per WhatsApp</span>
             <span className={styles.phone}>{site.phoneIntl}</span>
           </span>
+          <span className={styles.arrow} aria-hidden="true">↗</span>
         </a>
         {includeBooking && (
           <a href={site.bookingUrl} className={`${styles.button} ${styles.booking}`} target="_blank" rel="noopener noreferrer">

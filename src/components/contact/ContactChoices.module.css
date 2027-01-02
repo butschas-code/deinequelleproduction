@@ -139,7 +139,8 @@
 }
 
 .panel .primary:hover .arrow,
-.panel .booking:hover .arrow {
+.panel .booking:hover .arrow,
+.panel .whatsapp:hover .arrow {
   transform: translate(2px, -2px);
 }
 
@@ -147,6 +148,7 @@
 .panel .whatsapp { justify-content: flex-start; background: var(--beige); border-color: color-mix(in srgb, var(--sage-accent) 22%, var(--sand) 78%); color: var(--sage-dark); }
 .panel .whatsapp:hover { background: var(--sage); border-color: var(--sage-accent); }
 .panel .whatsapp:focus-visible { outline-color: var(--sage-accent); }
+.panel .whatsapp .arrow { margin-left: auto; }
 .panel .icon { width: 22px; height: 22px; flex-shrink: 0; }
 .panel .whatsapp .icon { color: #25d366; }
 .panel .copy { display: flex; flex-direction: column; align-items: flex-start; gap: 0.15rem; min-width: 0; }
