@@ -54,6 +54,8 @@ export type LandingMethodData = {
   intro?: string;
   stepsHeading?: string;
   steps: [LandingStepItem, LandingStepItem, LandingStepItem];
+  moreHref?: string;
+  moreLabel?: string;
 };
 
 export type LandingProfileCredential = {

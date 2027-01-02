@@ -60,7 +60,7 @@ export function ContactChoices({
         <a href={whatsappHref} className={`${styles.button} ${styles.whatsapp}`} target="_blank" rel="noopener noreferrer">
           <WhatsAppIcon className={styles.icon} />
           <span className={styles.copy}>
-            <span className={styles.label}>WhatsApp-Nachricht</span>
+            <span className={styles.label}>Fragen direkt per WhatsApp</span>
             <span className={styles.phone}>{site.phoneIntl}</span>
           </span>
         </a>

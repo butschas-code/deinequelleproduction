@@ -131,6 +131,22 @@ export const schlafproblemeLanding: TopicLandingData = {
       "Wir schauen gemeinsam, wann du schlecht schläfst und was dich in diesen Momenten beschäftigt. In der Sitzung verbinde ich das Gespräch mit kinesiologischen Techniken und sanfter Körperarbeit.",
   },
   conversationSteps: sharedConversationSteps,
+  method: {
+    steps: [
+      {
+        title: "Gespräch",
+        text: "Du erzählst, wie du schläfst und was dich gerade beschäftigt.",
+      },
+      {
+        title: "Muskeltest",
+        text: "Die Muskelreaktion gibt Rückmeldung über unbewusste Stress- und Belastungsmuster.",
+      },
+      {
+        title: "Individuelle Methoden",
+        text: "Je nach Anliegen arbeite ich mit kinesiologischen Techniken und sanfter Körperarbeit.",
+      },
+    ],
+  },
   profile: {
     eyebrow: "Über Claudia Dimmler",
     heading: "Meine persönliche Erfahrung mit Schlafbeschwerden",
@@ -218,6 +234,22 @@ export const kinderwunschLanding: TopicLandingData = {
       "In meiner Praxis bekommst du Raum für deine Gefühle und für das, was dich in dieser Zeit bewegt. Wir schauen gemeinsam, was deinen Körper und dein Nervensystem belastet, und suchen Wege zurück in mehr Ruhe und Stabilität. Auch ergänzend zu Arztterminen, Untersuchungen und Behandlungen wie IVF, IUI oder ICSI.",
   },
   conversationSteps: kinderwunschConversationSteps,
+  method: {
+    steps: [
+      {
+        title: "Gespräch",
+        text: "Du erzählst in Ruhe, wo du auf deinem Weg stehst, was dich belastet und was du dir wünschst.",
+      },
+      {
+        title: "Muskeltest",
+        text: "Die Muskelreaktion gibt Rückmeldung über unbewusste Stress- und Belastungsmuster.",
+      },
+      {
+        title: "Individuelle Methoden",
+        text: "Je nach Anliegen arbeite ich mit kinesiologischen Techniken und sanfter Körperarbeit.",
+      },
+    ],
+  },
   profile: {
     eyebrow: "Über Claudia Dimmler",
     heading: "Mein eigener Kinderwunschweg",
@@ -311,6 +343,22 @@ export const zyklusbeschwerdenLanding: TopicLandingData = {
       "Wir schauen gemeinsam hin, was hinter deinen Zyklusbeschwerden stecken könnte und was deinen Körper zusätzlich fordert. In der Sitzung verbinde ich das Gespräch mit kinesiologischen Techniken und sanfter Körperarbeit, um deinen Körper zu entlasten und wieder mehr Balance zu unterstützen.",
   },
   conversationSteps: sharedConversationSteps,
+  method: {
+    steps: [
+      {
+        title: "Gespräch",
+        text: "Du erzählst, welche Zyklusbeschwerden dich begleiten, wie dein Alltag aussieht und was du dir wünschst.",
+      },
+      {
+        title: "Muskeltest",
+        text: "Die Muskelreaktion gibt Rückmeldung über unbewusste Stress- und Belastungsmuster.",
+      },
+      {
+        title: "Individuelle Methoden",
+        text: "Je nach Anliegen arbeite ich mit kinesiologischen Techniken und sanfter Körperarbeit.",
+      },
+    ],
+  },
   profile: {
     eyebrow: "Über Claudia Dimmler",
     heading: "Warum mir Zyklusbeschwerden am Herzen liegen",
@@ -399,6 +447,22 @@ export const verspannungenNackenschmerzenLanding: TopicLandingData = {
       "Wir schauen gemeinsam hin, was hinter den Verspannungen steckt, wann und warum dein Körper festhält. In der Sitzung verbinde ich das Gespräch mit kinesiologischen Techniken und sanfter Körperarbeit, um Anspannung und Belastungsmuster dort zu betrachten, wo sie entstehen.",
   },
   conversationSteps: sharedConversationSteps,
+  method: {
+    steps: [
+      {
+        title: "Gespräch",
+        text: "Du erzählst, wo es zieht oder spannt, was bisher geholfen hat und welche Belastungen gerade da sind.",
+      },
+      {
+        title: "Muskeltest",
+        text: "Die Muskelreaktion gibt Rückmeldung über unbewusste Stress- und Belastungsmuster.",
+      },
+      {
+        title: "Individuelle Methoden",
+        text: "Je nach Anliegen arbeite ich mit kinesiologischen Techniken und sanfter Körperarbeit.",
+      },
+    ],
+  },
   profile: {
     eyebrow: "Über Claudia Dimmler",
     heading: "Meine persönliche Erfahrung mit Verspannungen und Nackenschmerzen",

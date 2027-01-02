@@ -126,9 +126,9 @@
 .landing .eyebrow {
   margin-bottom: 1.1rem;
   color: var(--accent);
-  font-size: 0.7825rem;
-  font-weight: 500;
-  letter-spacing: 0.105em;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
@@ -187,7 +187,7 @@
 }
 
 .landing .stepsContact {
-  max-width: 48rem;
+  max-width: 60rem;
   margin: 1.5rem auto 0;
 }
 
@@ -280,41 +280,57 @@
 }
 
 .landing .method {
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
   background: var(--surface-soft);
 }
 
 .landing .methodHeader {
   display: grid;
   grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
-  align-items: center;
+  align-items: start;
   gap: clamp(0.9rem, 5vw, 5rem);
 }
 
+.landing .methodIntroCopy {
+  display: grid;
+  gap: 0.75rem;
+  justify-items: start;
+}
+
 .landing .methodHeader p {
-  max-width: 48ch;
+  max-width: 50ch;
   color: var(--muted);
 }
 
-.landing .methodIntro {
-  margin-block: clamp(1.75rem, 4vw, 3.25rem) 0.85rem;
+.landing .methodMoreLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   color: var(--accent);
-  font-size: clamp(1.3rem, 2vw, 1.65rem);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.landing .methodMoreLink:hover {
+  opacity: 0.8;
 }
 
 .landing .methodList {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.8rem;
+  margin-top: clamp(1.4rem, 3vw, 2.25rem);
 }
 
 .landing .methodList li {
-  padding: clamp(1rem, 2.3vw, 1.65rem);
+  padding: clamp(1rem, 2vw, 1.4rem);
   border: 1px solid var(--line);
   border-radius: 0.55rem;
   background: var(--paper);
 }
 
-.landing .methodList h4 {
+.landing .methodList h3 {
   color: var(--accent);
   font-family: var(--f-d);
   font-size: 1.125rem;
@@ -371,9 +387,9 @@
 .landing .profileEyebrow {
   margin-bottom: 0.75rem;
   color: var(--accent);
-  font-size: 0.7825rem;
-  font-weight: 500;
-  letter-spacing: 0.105em;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
@@ -381,11 +397,11 @@
   display: grid;
   gap: 0.9rem;
   margin-top: 1.15rem;
-  color: var(--muted);
+  color: var(--ink);
 }
 
 .landing .profileClosing {
-  color: var(--ink);
+  color: inherit;
   font-weight: 500;
 }
 
@@ -433,8 +449,8 @@
 .landing .learnMoreEyebrow {
   margin-bottom: 0.5rem;
   color: var(--accent);
-  font-size: 0.76rem;
-  font-weight: 500;
+  font-size: 0.9375rem;
+  font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -600,7 +616,7 @@
 }
 
 .landing .finalContact {
-  max-width: 48rem;
+  max-width: 60rem;
 }
 
 .landing .medicalNote {

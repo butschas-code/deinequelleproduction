@@ -117,7 +117,7 @@ export function PortraitHero({ cover = false }: { cover?: boolean }) {
                 <path d="M8 7.5c0 4.5 4 8 8 8l1-2.2-2.7-1.2-1.1 1.1a8.2 8.2 0 0 1-3.2-3.1l1-1.2L9.8 6.5 8 7.5Z" fill="currentColor" />
               </svg>
               <span className="btn-whatsapp-copy">
-                <span className="btn-whatsapp-label">WhatsApp-Nachricht</span>
+                <span className="btn-whatsapp-label">Fragen direkt per WhatsApp</span>
                 <span className="btn-whatsapp-phone">{site.phoneIntl}</span>
               </span>
               <span className="btn-pi"><Arrow /></span>
