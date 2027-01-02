@@ -188,7 +188,7 @@ export const schlafproblemeLanding: TopicLandingData = {
   finalCta: {
     heading: "Lass uns herausfinden, ob Kinesiologie zu dir passt.",
     description:
-      "Im kostenlosen, unverbindlichen Infogespräch besprechen wir deine Schlafprobleme. Du stellst Fragen, ich antworte.",
+      "Im kostenlosen, unverbindlichen Infogespräch besprechen wir deine Schlafprobleme, und ich beantworte gerne deine Fragen.",
     medicalNote:
       "Hinweis: In der Kinesiologie werden keine medizinischen Diagnosen gestellt. Bei anhaltenden Schlafproblemen ist eine ärztliche Abklärung sinnvoll.",
   },
@@ -303,7 +303,7 @@ export const kinderwunschLanding: TopicLandingData = {
   finalCta: {
     heading: "Lass uns herausfinden, ob Kinesiologie für dich passt.",
     description:
-      "Im kostenlosen, unverbindlichen Infogespräch besprechen wir deine Situation rund um den Kinderwunsch. Du stellst Fragen, ich antworte.",
+      "Im kostenlosen, unverbindlichen Infogespräch besprechen wir deine Situation rund um den Kinderwunsch, und ich beantworte gerne deine Fragen.",
     medicalNote:
       "Hinweis: In der Kinesiologie werden keine medizinischen Diagnosen gestellt. Sie begleitet dich als natürliche Kinderwunschbegleitung oder ergänzend zu einer medizinisch unterstützten Behandlung. Sie gibt keine Schwangerschaftsversprechen, kann dich aber stärken.",
   },
@@ -399,7 +399,7 @@ export const zyklusbeschwerdenLanding: TopicLandingData = {
   finalCta: {
     heading: "Lass uns herausfinden, ob Kinesiologie zu dir passt.",
     description:
-      "Im kostenlosen, unverbindlichen Infogespräch besprechen wir deine Zyklusbeschwerden. Du stellst Fragen, ich antworte.",
+      "Im kostenlosen, unverbindlichen Infogespräch besprechen wir deine Zyklusbeschwerden, und ich beantworte gerne deine Fragen.",
     medicalNote:
       "Hinweis: In der Kinesiologie werden keine medizinischen Diagnosen gestellt. Bei anhaltenden Zyklusbeschwerden ist eine ärztliche Abklärung sinnvoll.",
   },
@@ -503,7 +503,7 @@ export const verspannungenNackenschmerzenLanding: TopicLandingData = {
   finalCta: {
     heading: "Lass uns herausfinden, ob Kinesiologie zu dir passt.",
     description:
-      "Im kostenlosen, unverbindlichen Infogespräch besprechen wir deine Nackenschmerzen und Verspannungen. Du stellst Fragen, ich antworte.",
+      "Im kostenlosen, unverbindlichen Infogespräch besprechen wir deine Nackenschmerzen und Verspannungen, und ich beantworte gerne deine Fragen.",
     medicalNote:
       "Hinweis: In der Kinesiologie werden keine medizinischen Diagnosen gestellt. Bei anhaltenden Schmerzen und Verspannungen ist eine ärztliche Abklärung sinnvoll.",
   },
