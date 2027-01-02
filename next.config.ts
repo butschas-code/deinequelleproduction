@@ -67,13 +67,53 @@ const nextConfig: NextConfig = {
         statusCode: 301,
       },
       {
+        source: "/kinderwunsch",
+        destination: "/schwerpunkte/kinderwunsch",
+        statusCode: 301,
+      },
+      {
+        source: "/kinderwunsch/",
+        destination: "/schwerpunkte/kinderwunsch",
+        statusCode: 301,
+      },
+      {
+        source: "/schlafprobleme",
+        destination: "/schwerpunkte/schlafprobleme",
+        statusCode: 301,
+      },
+      {
+        source: "/schlafprobleme/",
+        destination: "/schwerpunkte/schlafprobleme",
+        statusCode: 301,
+      },
+      {
+        source: "/zyklusbeschwerden",
+        destination: "/schwerpunkte/zyklusbeschwerden",
+        statusCode: 301,
+      },
+      {
+        source: "/zyklusbeschwerden/",
+        destination: "/schwerpunkte/zyklusbeschwerden",
+        statusCode: 301,
+      },
+      {
         source: "/nackenschmerzen",
-        destination: "/verspannungen-nackenschmerzen",
+        destination: "/schwerpunkte/verspannungen-nackenschmerzen",
         statusCode: 301,
       },
       {
         source: "/nackenschmerzen/",
-        destination: "/verspannungen-nackenschmerzen",
+        destination: "/schwerpunkte/verspannungen-nackenschmerzen",
+        statusCode: 301,
+      },
+      {
+        source: "/verspannungen-nackenschmerzen",
+        destination: "/schwerpunkte/verspannungen-nackenschmerzen",
+        statusCode: 301,
+      },
+      {
+        source: "/verspannungen-nackenschmerzen/",
+        destination: "/schwerpunkte/verspannungen-nackenschmerzen",
         statusCode: 301,
       },
     ];

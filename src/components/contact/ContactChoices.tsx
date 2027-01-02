@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { ContactAction } from "./ContactAction";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 import { site } from "@/data/site";
 import styles from "./ContactChoices.module.css";
@@ -53,10 +53,10 @@ export function ContactChoices({
         </>
       )}
       <div className={`${styles.actions}${!includeBooking ? ` ${styles.actionsTwo}` : ""}`}>
-        <Link href="/kontakt" className={`${styles.button} ${styles.primary}`}>
-          <span className={styles.label}>Kontaktformular</span>
+        <ContactAction href={site.infoConversationHref} className={`${styles.button} ${styles.primary}`}>
+          <span className={styles.label}>Kostenfreies Infogespräch</span>
           <span className={styles.arrow} aria-hidden="true">↗</span>
-        </Link>
+        </ContactAction>
         <a href={whatsappHref} className={`${styles.button} ${styles.whatsapp}`} target="_blank" rel="noopener noreferrer">
           <WhatsAppIcon className={styles.icon} />
           <span className={styles.copy}>

@@ -893,25 +893,22 @@ export function DesignFooter() {
                     <Link href={item.href}>{item.label}</Link>
                   </li>
                 ))}
-                <li>
-                  <Link href="/schlafprobleme">Schlafprobleme</Link>
-                </li>
               </ul>
             </div>
             <div className="footer-col links-col">
               <h4>Schwerpunkte</h4>
               <ul>
                 <li>
-                  <Link href="/schlafprobleme">Schlafprobleme</Link>
+                  <Link href="/schwerpunkte/schlafprobleme">Schlafprobleme</Link>
                 </li>
                 <li>
-                  <Link href="/kinderwunsch">Kinderwunsch</Link>
+                  <Link href="/schwerpunkte/kinderwunsch">Kinderwunsch</Link>
                 </li>
                 <li>
-                  <Link href="/zyklusbeschwerden">Zyklusbeschwerden</Link>
+                  <Link href="/schwerpunkte/zyklusbeschwerden">Zyklusbeschwerden</Link>
                 </li>
                 <li>
-                  <Link href="/verspannungen-nackenschmerzen">Verspannungen &amp; Nackenschmerzen</Link>
+                  <Link href="/schwerpunkte/verspannungen-nackenschmerzen">Verspannungen &amp; Nackenschmerzen</Link>
                 </li>
               </ul>
             </div>

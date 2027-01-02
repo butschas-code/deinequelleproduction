@@ -1,5 +1,4 @@
 import Image, { getImageProps } from "next/image";
-import Link from "next/link";
 import { portraitHero } from "@/data/portraitHero";
 import { site } from "@/data/site";
 import styles from "./PortraitHero.module.css";
@@ -109,9 +108,9 @@ export function PortraitHero({ cover = false }: { cover?: boolean }) {
           </h1>
           <p className={`hero-sub ${styles.lead}`}>{portraitHero.lead}</p>
           <div className={styles.actions}>
-            <Link href="/kontakt" className="btn-primary">
-              Kontaktformular<span className="btn-pi"><Arrow /></span>
-            </Link>
+            <button type="button" data-info-conversation aria-haspopup="dialog" className="btn-primary">
+              {portraitHero.primaryAction}<span className="btn-pi"><Arrow /></span>
+            </button>
             <a href={site.whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-whatsapp">
               <svg viewBox="0 0 24 24" fill="none" className="btn-whatsapp-icon" aria-hidden="true">
                 <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.3-4.7a8.5 8.5 0 1 1 16.2-4.1Z" stroke="currentColor" strokeWidth="1.6" />

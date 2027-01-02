@@ -100,7 +100,7 @@ const sharedHeroContactDescription =
 
 export const schlafproblemeLanding: TopicLandingData = {
   id: "schlafprobleme",
-  canonicalPath: "/schlafprobleme",
+  canonicalPath: "/schwerpunkte/schlafprobleme",
   theme: "sage",
   contactTopic: "Kinesiologie",
   whatsappMessage: "Hallo Claudia, ich möchte gerne ein kostenloses Infogespräch vereinbaren.",
@@ -180,7 +180,7 @@ export const schlafproblemeLanding: TopicLandingData = {
 
 export const kinderwunschLanding: TopicLandingData = {
   id: "kinderwunsch",
-  canonicalPath: "/kinderwunsch",
+  canonicalPath: "/schwerpunkte/kinderwunsch",
   theme: "wine",
   contactTopic: "Kinderwunsch",
   whatsappMessage: "Hallo Claudia, ich möchte gerne ein kostenloses Infogespräch zum Thema Kinderwunsch vereinbaren.",
@@ -279,7 +279,7 @@ export const kinderwunschLanding: TopicLandingData = {
 
 export const zyklusbeschwerdenLanding: TopicLandingData = {
   id: "zyklusbeschwerden",
-  canonicalPath: "/zyklusbeschwerden",
+  canonicalPath: "/schwerpunkte/zyklusbeschwerden",
   theme: "wine",
   contactTopic: "Kinesiologie",
   whatsappMessage: "Hallo Claudia, ich möchte gerne ein kostenloses Infogespräch zum Thema Zyklusbeschwerden vereinbaren.",
@@ -359,7 +359,7 @@ export const zyklusbeschwerdenLanding: TopicLandingData = {
 
 export const verspannungenNackenschmerzenLanding: TopicLandingData = {
   id: "verspannungen-nackenschmerzen",
-  canonicalPath: "/verspannungen-nackenschmerzen",
+  canonicalPath: "/schwerpunkte/verspannungen-nackenschmerzen",
   theme: "sage",
   contactTopic: "Kinesiologie",
   whatsappMessage:
