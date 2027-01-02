@@ -11,14 +11,14 @@ const sharedProfileMedia = {
 const sharedStep1: LandingStepItem = {
   title: "Kostenfreies Infogespräch",
   text: [
-    "Das Gespräch dauert max. 20 Minuten und ist unverbindlich. Schreibe mir via Kontaktformular, per WhatsApp oder buche online den Termin «Kostenfreies Kennenlerngespräch».",
-    "Natürlich darfst du auch direkt einen Online-Termin buchen oder einen passenden Termin anfragen.",
+    "Das Gespräch dauert bis zu 20 Minuten und ist unverbindlich. Schreibe mir via Kontaktformular, per WhatsApp oder buche online den Termin «Kostenfreies Kennenlerngespräch».",
+    "Natürlich darfst du auch direkt online einen Termin buchen oder einen passenden Termin anfragen.",
   ],
 };
 
 const sharedStep2: LandingStepItem = {
   title: "Passt Kinesiologie zu dir?",
-  text: "Wir finden gemeinsam heraus, ob du Kinesiologie ausprobieren möchtest. Wenn es für dich passt, vereinbaren wir gleich deinen ersten Termin – oder du buchst ihn direkt online beziehungsweise fragst mich per WhatsApp oder Kontaktformular nach einem passenden Termin.",
+  text: "Wir finden gemeinsam heraus, ob du Kinesiologie ausprobieren möchtest. Wenn es für dich passt, vereinbaren wir gleich deinen ersten Termin. Du kannst ihn aber auch direkt online buchen oder mich per WhatsApp oder Kontaktformular anfragen.",
 };
 
 export const sharedConversationSteps: LandingStepItem[] = [
@@ -26,7 +26,7 @@ export const sharedConversationSteps: LandingStepItem[] = [
   sharedStep2,
   {
     title: "Individuelle kinesiologische Therapie",
-    text: "Ab der ersten Sitzung wird deine Selbstregulation gefördert, ein bewusster Umgang mit deiner aktuellen Situation gefunden und deine Gesundheit gestärkt.",
+    text: "Ab der ersten Sitzung fördern wir deine Selbstregulation, stärken deine Gesundheit und entwickeln einen bewussten Umgang mit deiner aktuellen Situation.",
   },
 ];
 
@@ -38,7 +38,7 @@ const kinderwunschConversationSteps: LandingStepItem[] = [
   },
   {
     title: "Individuelle kinesiologische Therapie",
-    text: "Ab der ersten Sitzung wird Stress reduziert, deine Selbstregulation gefördert und ein bewusster Umgang mit deiner aktuellen Situation gefunden.",
+    text: "Ab der ersten Sitzung bauen wir Stress ab, fördern deine Selbstregulation und entwickeln einen bewussten Umgang mit deiner aktuellen Situation.",
   },
 ];
 
@@ -66,7 +66,7 @@ export const sharedFaqItems: LandingFaqItem[] = [
   {
     question: "Beteiligt sich die Krankenkasse an den Kosten?",
     answer:
-      "Ja, wenn du eine Zusatzversicherung hast, beteiligt sich die Krankenkasse im Rahmen deiner persönlichen Vertragsvereinbarungen an den Behandlungskosten. Ich bin für Kinesiologie EMR-zertifiziert. Erkundige dich vor deiner ersten Sitzung bei deiner Versicherung, welchen Betrag sie übernimmt. Es lohnt sich auch nachzufragen, wenn du keine Zusatzversicherung hast – manchmal wird dir anderweitig ein Anteil an die Behandlung finanziert.",
+      "Ja, mit einer entsprechenden Zusatzversicherung beteiligt sich deine Krankenkasse gemäss deiner Police an den Behandlungskosten. Ich bin für Kinesiologie EMR-zertifiziert. Erkundige dich vor deiner ersten Sitzung bei deiner Versicherung, welchen Betrag sie übernimmt. Auch ohne Zusatzversicherung lohnt sich eine Nachfrage: Manchmal wird trotzdem ein Anteil an die Behandlung übernommen.",
   },
   {
     question: "Wo ist die Praxis und wie komme ich hin?",
@@ -96,7 +96,7 @@ export const sharedFaqItems: LandingFaqItem[] = [
 const sharedEyebrow = "ADLIGENSWIL / LUZERN";
 const sharedHeroContactHeading = "Dein erster Schritt";
 const sharedHeroContactDescription =
-  "Im kostenlosen, unverbindlichen Infogespräch klären wir gemeinsam, ob Kinesiologie zu dir passt. Das Gespräch dauert max. 20 Minuten.";
+  "Im kostenlosen, unverbindlichen Infogespräch klären wir gemeinsam, ob Kinesiologie zu dir passt. Es dauert bis zu 20 Minuten.";
 
 export const schlafproblemeLanding: TopicLandingData = {
   id: "schlafprobleme",
@@ -111,7 +111,7 @@ export const schlafproblemeLanding: TopicLandingData = {
     lead: [
       "Du schläfst schlecht ein, wachst nachts auf oder fühlst dich morgens wie gerädert?",
       "Du hast schon einiges ausprobiert und liegst trotzdem immer wieder wach.",
-      "Deine Gedanken kreisen weiter – oder du bist todmüde, kannst aber einfach nicht einschlafen?",
+      "Deine Gedanken kreisen weiter, oder du bist todmüde und findest einfach keinen Schlaf.",
     ],
     contactHeading: sharedHeroContactHeading,
     contactDescription: sharedHeroContactDescription,
@@ -143,7 +143,7 @@ export const schlafproblemeLanding: TopicLandingData = {
       },
       {
         title: "Individuelle Methoden",
-        text: "Je nach Anliegen arbeite ich mit kinesiologischen Techniken und sanfter Körperarbeit.",
+        text: "Auf dieser Basis wähle ich kinesiologische Techniken und sanfte Körperarbeit, die zu deinem Anliegen passen.",
       },
     ],
   },
@@ -151,12 +151,12 @@ export const schlafproblemeLanding: TopicLandingData = {
     eyebrow: "Über Claudia Dimmler",
     heading: "Meine persönliche Erfahrung mit Schlafbeschwerden",
     paragraphs: [
-      "Mich plagten einige Jahre lang Schlafbeschwerden. Todmüde legte ich mich ins Bett und just ab diesem Moment war ich hellwach. Manchmal waren es Gedanken, die kreisten – oft aber war zuerst das Wachliegen da, welches dann kreisende Gedanken hervorbrachte.",
-      "Ich lag bis 02.00 oder 03.00 Uhr wach, und nach einer kurzen Schlafphase wurde ich mit dem ersten Geräusch geweckt und konnte nicht mehr einschlafen. Diese Zeit war äusserst anstrengend. Ich wusste oft nicht, wie ich den Tag überstehen werde, und sehnte mich trotzdem immer wieder nach dem Abend. Der Kreislauf wiederholte sich über Monate, und weitere Symptome begannen sich dazuzugesellen.",
-      "Heute geht es mir gut – ich habe einen Weg gefunden, mit meinen Schlafbeschwerden, die ich inzwischen als Hinweis meines Körpers betrachte, umzugehen.",
+      "Mich plagten einige Jahre lang Schlafbeschwerden. Todmüde legte ich mich ins Bett und just ab diesem Moment war ich hellwach. Manchmal waren es Gedanken, die kreisten, oft aber war zuerst das Wachliegen da, das erst kreisende Gedanken auslöste.",
+      "Ich lag bis 02.00 oder 03.00 Uhr wach, und nach einer kurzen Schlafphase wurde ich mit dem ersten Geräusch geweckt und konnte nicht mehr einschlafen. Diese Zeit war äusserst anstrengend. Ich wusste oft nicht, wie ich den Tag überstehen sollte, und sehnte mich trotzdem immer wieder nach dem Abend. Der Kreislauf wiederholte sich über Monate, und mit der Zeit kamen weitere Symptome hinzu.",
+      "Heute geht es mir gut. Ich habe einen Weg gefunden, mit meinen Schlafbeschwerden umzugehen, und sehe sie inzwischen als Hinweis meines Körpers.",
     ],
     closing:
-      "Ich weiss, wie zermürbend Phasen des gestörten Schlafs sein können. Deshalb ist es mir ein grosses Anliegen, Menschen mit ähnlichen Problemen zu unterstützen.",
+      "Ich weiss, wie zermürbend Phasen mit schlechtem Schlaf sein können. Deshalb ist es mir ein grosses Anliegen, Menschen mit ähnlichen Problemen zu unterstützen.",
     ...sharedProfileMedia,
   },
   learnMore: {
@@ -171,7 +171,7 @@ export const schlafproblemeLanding: TopicLandingData = {
     {
       question: "Was bietet Kinesiologie bei Schlafproblemen?",
       answer:
-        "Wenn du schwer einschläfst, nachts wach liegst oder morgens erschöpft bist, schauen wir gemeinsam, was dich rund um deinen Schlaf beschäftigt und was aus dem Lot oder störend ist. Durch die körperzentrierte Arbeitsweise der Kinesiologie werden Blockaden und Stressfaktoren erkannt und therapeutisch gelöst.",
+        "Wenn du schwer einschläfst, nachts wach liegst oder morgens erschöpft bist, schauen wir gemeinsam, was dich rund um deinen Schlaf beschäftigt und was deinen Schlaf stört oder aus dem Lot bringt. Mit der körperzentrierten Arbeitsweise der Kinesiologie spüren wir Blockaden und Stressfaktoren auf und arbeiten therapeutisch daran, sie zu lösen.",
     },
     {
       question: "Was erwartet mich im kostenlosen Infogespräch?",
@@ -181,7 +181,7 @@ export const schlafproblemeLanding: TopicLandingData = {
     {
       question: "Wie läuft die erste kinesiologische Sitzung ab?",
       answer:
-        "Wir beginnen mit einem Gespräch über deinen Schlaf und deine persönliche Situation. Danach wird die körperzentrierte Arbeit, in welcher die Muskeltestung als körpereigenes Feedbacksystem genutzt wird, Teil der Sitzung sein. Im Nachgespräch wird die ganze Sitzung nochmals aufgegriffen und es werden nachhaltige Schritte besprochen. Das Vorgehen ist individuell und auf dich und dein Anliegen angepasst.",
+        "Wir beginnen mit einem Gespräch über deinen Schlaf und deine persönliche Situation. Danach folgt die körperzentrierte Arbeit, bei der wir den Muskeltest als körpereigenes Feedbacksystem nutzen. Im Nachgespräch greifen wir die Sitzung nochmals auf und besprechen nachhaltige nächste Schritte. Das Vorgehen richte ich ganz nach dir und deinem Anliegen aus.",
     },
     ...sharedFaqItems,
   ],
@@ -231,7 +231,7 @@ export const kinderwunschLanding: TopicLandingData = {
     triedClosing: "Und trotzdem bleibt der Wunsch unerfüllt.",
     approachHeading: "Wie ich dich bei Kinderwunsch begleite",
     approachText:
-      "In meiner Praxis bekommst du Raum für deine Gefühle und für das, was dich in dieser Zeit bewegt. Wir schauen gemeinsam, was deinen Körper und dein Nervensystem belastet, und suchen Wege zurück in mehr Ruhe und Stabilität. Auch ergänzend zu Arztterminen, Untersuchungen und Behandlungen wie IVF, IUI oder ICSI.",
+      "In meiner Praxis haben deine Gefühle und Fragen Platz. Wir schauen gemeinsam, was deinen Körper und dein Nervensystem belastet, und suchen Wege zu mehr Ruhe und Stabilität. Die Begleitung eignet sich auch ergänzend zu Arztterminen, Untersuchungen und Behandlungen wie IVF, IUI oder ICSI.",
   },
   conversationSteps: kinderwunschConversationSteps,
   method: {
@@ -246,7 +246,7 @@ export const kinderwunschLanding: TopicLandingData = {
       },
       {
         title: "Individuelle Methoden",
-        text: "Je nach Anliegen arbeite ich mit kinesiologischen Techniken und sanfter Körperarbeit.",
+        text: "Auf dieser Basis wähle ich kinesiologische Techniken und sanfte Körperarbeit, die zu deinem Anliegen passen.",
       },
     ],
   },
@@ -258,11 +258,11 @@ export const kinderwunschLanding: TopicLandingData = {
       "Als wir uns ein drittes Kind wünschten, gingen wir zunächst ganz unbeschwert an das Thema heran. Doch die Monate vergingen, ohne dass sich eine Schwangerschaft einstellte. Nach einem Jahr des vergeblichen Versuchens veränderte sich etwas in mir. Obwohl ich bereits zwei Kinder hatte, fühlte ich mich plötzlich, als hätte ich noch gar keine. Ich konnte unser Familienleben kaum mehr geniessen, war neidisch auf andere und konnte schwangere Frauen kaum ertragen.",
       "Der Kinderwunsch bestimmte zunehmend unseren Alltag. Nähe und Intimität richteten sich nach den vermeintlich richtigen Zeitpunkten. Jeden Monat das Warten auf den Eisprung, danach die Hoffnung – und schliesslich wieder die ersten Anzeichen der Menstruation. Mit ihnen kam die bodenlose Enttäuschung. Monat für Monat. Ich verstand die Welt nicht mehr. Ein Kind zu bekommen, das musste doch etwas ganz Natürliches sein!",
       "Eine Untersuchung brachte schliesslich eine niederschmetternde Diagnose: frühzeitige Wechseljahre. Mir wurde gesagt, dass ich auch mit unterstützenden Massnahmen keine Chancen hätte, schwanger zu werden. Für mich brach eine Welt zusammen.",
-      "Knapp drei Jahre nach dieser Diagnose wurde ich – entgegen aller damaligen Erwartungen – nochmals schwanger. Trotz Komplikationen während der Schwangerschaft durfte ich schliesslich unsere dritte Tochter in die Arme schliessen.",
-      "Diese Erfahrungen haben mich tief geprägt. Ich weiss, wie es sich anfühlt, wenn der Kinderwunsch das ganze Leben vereinnahmt und kaum noch Platz für Leichtigkeit und Freude bleibt. Deshalb ist es mir heute ein Herzensanliegen, Frauen und Paare auf ihrem Kinderwunschweg zu begleiten – aus dem belastenden Gedankenkarussell herauszufinden, Stress zu regulieren und wieder mehr Gelassenheit und Vertrauen in den eigenen Körper zu entwickeln.",
+      "Knapp drei Jahre nach dieser Diagnose wurde ich, entgegen aller damaligen Erwartungen, nochmals schwanger. Trotz Komplikationen während der Schwangerschaft durfte ich schliesslich unsere dritte Tochter in die Arme schliessen.",
+      "Diese Erfahrungen haben mich tief geprägt. Ich weiss, wie es sich anfühlt, wenn der Kinderwunsch das ganze Leben vereinnahmt und kaum noch Platz für Leichtigkeit und Freude bleibt. Deshalb ist es mir heute ein Herzensanliegen, Frauen und Paare auf diesem Weg zu begleiten und dabei zu unterstützen, aus dem Gedankenkarussell herauszufinden, Stress zu regulieren und wieder mehr Gelassenheit und Vertrauen in den eigenen Körper zu entwickeln.",
     ],
     closing:
-      "Jeder Körper bringt seine eigene Ausgangslage mit. Manchmal sind die Voraussetzungen herausfordernd und nicht so, wie wir sie uns wünschen würden. Doch diese Ausgangslage ist nicht zwingend gleichbedeutend mit einer festgelegten Zukunft. Unser Körper kann seine vorhandenen Möglichkeiten und Ressourcen unterschiedlich nutzen – ich möchte Frauen und Paare darin bestärken, dem eigenen Körper wieder mehr Vertrauen zu schenken.",
+      "Jeder Körper bringt seine eigene Ausgangslage mit. Manchmal sind die Voraussetzungen schwieriger, als wir sie uns wünschen würden. Doch das legt die Zukunft nicht zwingend fest. Unser Körper kann seine Ressourcen auf unterschiedliche Weise nutzen. Ich möchte Frauen und Paare darin bestärken, dem eigenen Körper wieder mehr Vertrauen zu schenken.",
     ...sharedProfileMedia,
   },
   learnMore: {
@@ -281,7 +281,7 @@ export const kinderwunschLanding: TopicLandingData = {
           text: "Wenn das Warten, der Druck oder medizinische Termine an deinen Kräften zehren, liegt der Fokus auf Stressregulation, emotionaler Entlastung und mehr Verbindung zu deinem Körper.",
         },
         {
-          text: "Bei natürlicher Begleitung, ohne medizinische Intervention, schauen wir auch gezielt darauf, deinen Zyklus in Anatomie und Physiologie zu unterstützen. Nebst einer medizinischen Behandlung liegt der Fokus auf Stressregulation bei dir selbst oder auch in der Partnerschaft.",
+          text: "Bei natürlicher Begleitung ohne medizinische Intervention schauen wir auch gezielt darauf, deinen Zyklus in Anatomie und Physiologie zu unterstützen. Begleitend zu einer medizinischen Behandlung steht die Stressregulation im Vordergrund, für dich selbst oder gemeinsam in der Partnerschaft.",
         },
         {
           text: "Kinesiologie ersetzt keine medizinische Behandlung und gibt keine Schwangerschaftsversprechen, kann dich aber ergänzend stärken.",
@@ -296,7 +296,7 @@ export const kinderwunschLanding: TopicLandingData = {
     {
       question: "Wie läuft die erste kinesiologische Sitzung ab?",
       answer:
-        "Wir beginnen mit einem Gespräch über deine Situation und deine Fragen. Danach wird die körperzentrierte Arbeit, in welcher die Muskeltestung als körpereigenes Feedbacksystem genutzt wird, Teil der Sitzung sein. Im Nachgespräch wird die ganze Sitzung nochmals aufgegriffen und es werden nachhaltige Schritte besprochen. Das Vorgehen ist individuell und auf dich und dein Anliegen angepasst.",
+        "Wir beginnen mit einem Gespräch über deine Situation und deine Fragen. Danach folgt die körperzentrierte Arbeit, bei der wir den Muskeltest als körpereigenes Feedbacksystem nutzen. Im Nachgespräch greifen wir die Sitzung nochmals auf und besprechen nachhaltige nächste Schritte. Das Vorgehen richte ich ganz nach dir und deinem Anliegen aus.",
     },
     ...sharedFaqItems,
   ],
@@ -305,7 +305,7 @@ export const kinderwunschLanding: TopicLandingData = {
     description:
       "Im kostenlosen, unverbindlichen Infogespräch besprechen wir deine Situation rund um den Kinderwunsch. Du stellst Fragen, ich antworte.",
     medicalNote:
-      "Hinweis: In der Kinesiologie werden keine medizinischen Diagnosen gestellt. Kinesiologie begleitet dich als natürliche Kinderwunschbegleitung oder ergänzend zu einer medizinisch unterstützten Kinderwunschbehandlung. Kinesiologie gibt keine Schwangerschaftsversprechen, kann dich aber stärken.",
+      "Hinweis: In der Kinesiologie werden keine medizinischen Diagnosen gestellt. Sie begleitet dich als natürliche Kinderwunschbegleitung oder ergänzend zu einer medizinisch unterstützten Behandlung. Sie gibt keine Schwangerschaftsversprechen, kann dich aber stärken.",
   },
 };
 
@@ -321,7 +321,7 @@ export const zyklusbeschwerdenLanding: TopicLandingData = {
     titleEmphasis: "bei Zyklusbeschwerden",
     lead: [
       "Schmerzhafte Mens, PMS, Stimmungsschwankungen, Brustspannen, Kopfschmerzen, übermässige Blutungen oder ein unregelmässiger Zyklus?",
-      "Vielleicht hörst du in der Praxis «alles normal», obwohl es dir jeden Monat zu schaffen macht – oder du bekommst den Rat zur «Pille».",
+      "Vielleicht hörst du in der Praxis «alles normal», obwohl es dir jeden Monat zu schaffen macht, oder dir wird zur «Pille» geraten.",
       "Du wünschst dir wieder mehr Leichtigkeit in deinem Zyklus.",
     ],
     contactHeading: sharedHeroContactHeading,
@@ -337,10 +337,10 @@ export const zyklusbeschwerdenLanding: TopicLandingData = {
     triedHeading: "Schon versucht?",
     triedItems: ["Mönchspfeffer", "Magnesium", "Schmerzmittel", "Wärmeflasche", "Tipps aus Foren"],
     triedClosing:
-      "Vielleicht suchst du nach einer Begleitung, die über kurzfristige oder hormonell initiierte Linderung hinausgeht.",
+      "Vielleicht suchst du nach einer Begleitung, die über kurzfristige oder hormonelle Linderung hinausgeht.",
     approachHeading: "Wie ich dich bei Zyklusbeschwerden begleite",
     approachText:
-      "Wir schauen gemeinsam hin, was hinter deinen Zyklusbeschwerden stecken könnte und was deinen Körper zusätzlich fordert. In der Sitzung verbinde ich das Gespräch mit kinesiologischen Techniken und sanfter Körperarbeit, um deinen Körper zu entlasten und wieder mehr Balance zu unterstützen.",
+      "Wir schauen gemeinsam hin, was hinter deinen Zyklusbeschwerden stecken könnte und was deinen Körper zusätzlich fordert. In der Sitzung verbinde ich das Gespräch mit kinesiologischen Techniken und sanfter Körperarbeit, um dich zu entlasten und wieder mehr Gleichgewicht zu fördern.",
   },
   conversationSteps: sharedConversationSteps,
   method: {
@@ -355,7 +355,7 @@ export const zyklusbeschwerdenLanding: TopicLandingData = {
       },
       {
         title: "Individuelle Methoden",
-        text: "Je nach Anliegen arbeite ich mit kinesiologischen Techniken und sanfter Körperarbeit.",
+        text: "Auf dieser Basis wähle ich kinesiologische Techniken und sanfte Körperarbeit, die zu deinem Anliegen passen.",
       },
     ],
   },
@@ -363,11 +363,11 @@ export const zyklusbeschwerdenLanding: TopicLandingData = {
     eyebrow: "Über Claudia Dimmler",
     heading: "Warum mir Zyklusbeschwerden am Herzen liegen",
     paragraphs: [
-      "Vielleicht, weil ich eine Frau bin und das Auf und Ab in den Phasen des Zyklus selbst kenne? Bei mir persönlich waren es eher die Wechseljahre, die mich gefordert haben – nichtsdestotrotz gehört all das eng zusammen.",
-      "Aus meiner Sicht sind Zyklusbeschwerden wichtige Hinweise darauf, was im Körper nicht im Lot ist und wo wir Potenzial für unsere Gesundheit entdecken können. Oft ist nicht allein der Ablauf der Hormone gestört – vielmals ist es das, was rund um den Zyklus geschieht.",
+      "Vielleicht, weil ich eine Frau bin und das Auf und Ab in den Phasen des Zyklus selbst kenne? Bei mir persönlich waren es eher die Wechseljahre, die mich gefordert haben. Nichtsdestotrotz gehört all das eng zusammen.",
+      "Aus meiner Sicht sind Zyklusbeschwerden wichtige Hinweise darauf, was im Körper nicht im Lot ist und wo wir Potenzial für unsere Gesundheit entdecken können. Oft ist nicht allein der Ablauf der Hormone gestört. Vielmals ist es das, was rund um den Zyklus geschieht.",
     ],
     closing:
-      "Betrachten wir dies ganz aufmerksam, können wir einerseits den Zyklus ins Gleichgewicht bringen und andererseits ganz viel Gutes für unsere gesamte Gesundheit leisten.",
+      "Betrachten wir dies ganz aufmerksam, können wir einerseits den Zyklus ins Gleichgewicht bringen und andererseits viel Gutes für unsere gesamte Gesundheit tun.",
     ...sharedProfileMedia,
   },
   learnMore: {
@@ -382,7 +382,7 @@ export const zyklusbeschwerdenLanding: TopicLandingData = {
     {
       question: "Was bietet Kinesiologie bei Zyklusbeschwerden?",
       answer:
-        "Bei schmerzhafter Mens, PMS, Stimmungsschwankungen, Brustspannen, übermässiger Blutung oder unregelmässigem Zyklus schauen wir gemeinsam auf körperliche und emotionale Belastungsmuster.",
+        "Bei schmerzhafter Mens, PMS, Stimmungsschwankungen, Brustspannen, übermässiger Blutung oder unregelmässigem Zyklus schauen wir gemeinsam auf körperliche und emotionale Belastungsmuster. Mit dem Muskeltest und sanfter Körperarbeit suchen wir Wege, deinen Körper zu entlasten.",
     },
     {
       question: "Was erwartet mich im kostenlosen Infogespräch?",
@@ -392,7 +392,7 @@ export const zyklusbeschwerdenLanding: TopicLandingData = {
     {
       question: "Wie läuft die erste kinesiologische Sitzung ab?",
       answer:
-        "Wir beginnen mit einem Gespräch über deinen Zyklus und deine persönliche Situation. Danach wird die körperzentrierte Arbeit, in welcher die Muskeltestung als körpereigenes Feedbacksystem genutzt wird, Teil der Sitzung sein. Im Nachgespräch wird die ganze Sitzung nochmals aufgegriffen und es werden nachhaltige Schritte besprochen. Das Vorgehen ist individuell und auf dich und dein Anliegen angepasst.",
+        "Wir beginnen mit einem Gespräch über deinen Zyklus und deine persönliche Situation. Danach folgt die körperzentrierte Arbeit, bei der wir den Muskeltest als körpereigenes Feedbacksystem nutzen. Im Nachgespräch greifen wir die Sitzung nochmals auf und besprechen nachhaltige nächste Schritte. Das Vorgehen richte ich ganz nach dir und deinem Anliegen aus.",
     },
     ...sharedFaqItems,
   ],
@@ -441,10 +441,10 @@ export const verspannungenNackenschmerzenLanding: TopicLandingData = {
       "Entspannungsübungen",
       "Nahrungsergänzung",
     ],
-    triedClosing: "Vieles bringt nur kurzzeitig Linderung, dann kehren die Verspannungen wieder zurück.",
-    approachHeading: "Wie ich dich bei Nackenschmerzen begleite",
+    triedClosing: "Vieles bringt nur kurzzeitig Linderung, dann kehren die Verspannungen zurück.",
+    approachHeading: "Wie ich dich bei Verspannungen begleite",
     approachText:
-      "Wir schauen gemeinsam hin, was hinter den Verspannungen steckt, wann und warum dein Körper festhält. In der Sitzung verbinde ich das Gespräch mit kinesiologischen Techniken und sanfter Körperarbeit, um Anspannung und Belastungsmuster dort zu betrachten, wo sie entstehen.",
+      "Wir schauen gemeinsam hin, was hinter den Verspannungen steckt und wann und warum dein Körper festhält. In der Sitzung verbinde ich das Gespräch mit kinesiologischen Techniken und sanfter Körperarbeit, um Anspannung und Belastungsmuster dort anzugehen, wo sie entstehen.",
   },
   conversationSteps: sharedConversationSteps,
   method: {
@@ -459,7 +459,7 @@ export const verspannungenNackenschmerzenLanding: TopicLandingData = {
       },
       {
         title: "Individuelle Methoden",
-        text: "Je nach Anliegen arbeite ich mit kinesiologischen Techniken und sanfter Körperarbeit.",
+        text: "Auf dieser Basis wähle ich kinesiologische Techniken und sanfte Körperarbeit, die zu deinem Anliegen passen.",
       },
     ],
   },
@@ -467,11 +467,11 @@ export const verspannungenNackenschmerzenLanding: TopicLandingData = {
     eyebrow: "Über Claudia Dimmler",
     heading: "Meine persönliche Erfahrung mit Verspannungen und Nackenschmerzen",
     paragraphs: [
-      "Ich bin ein sehr aktiver Mensch und fühle mich wohl, wenn viel läuft. Familie, Beruf, Weiterbildungen und der Aufbau meiner beiden Geschäftszweige liessen meinen Alltag oft sehr ausgefüllt sein. Verspannungen und Nackenschmerzen gehörten für mich lange einfach dazu. Spannungsbedingte Kopfschmerzen bis hin zu Migräneattacken waren die Folge. Nach schulmedizinischen Abklärungen blieb mir vor allem die Empfehlung, möglichst frühzeitig Schmerzmittel einzunehmen.",
-      "Erst durch die Kinesiologie fand ich einen anderen Weg. Mit kinesiologischen Techniken konnte ich meine körperlichen Verspannungen lösen und gleichzeitig lernen, meine Beschwerden als mögliche Hinweise meines Körpers auf Belastungen und Ungleichgewichte wahrzunehmen. Ich erkannte die Zusammenhänge zwischen meinem Lebensstil und meinen Verspannungen und lernte, bewusster auf meine eigenen Bedürfnisse zu achten und auch einmal einen Gang zurückzuschalten. Heute benötige ich nur noch äusserst selten Medikamente.",
+      "Ich bin ein sehr aktiver Mensch und fühle mich wohl, wenn viel läuft. Familie, Beruf, Weiterbildungen und der Aufbau meiner beiden Geschäftszweige füllten meinen Alltag stark aus. Verspannungen und Nackenschmerzen gehörten für mich lange einfach dazu. Spannungsbedingte Kopfschmerzen bis hin zu Migräneattacken waren die Folge. Nach schulmedizinischen Abklärungen blieb mir vor allem die Empfehlung, möglichst frühzeitig Schmerzmittel einzunehmen.",
+      "Erst durch die Kinesiologie fand ich einen anderen Weg. Mit kinesiologischen Techniken konnte ich meine Verspannungen lösen und lernte gleichzeitig, die Beschwerden als mögliche Hinweise meines Körpers auf Belastungen wahrzunehmen. So erkannte ich die Zusammenhänge mit meinem Lebensstil, achtete bewusster auf meine eigenen Bedürfnisse und lernte, auch einmal einen Gang zurückzuschalten. Heute brauche ich nur noch äusserst selten Medikamente.",
     ],
     closing:
-      "Genau diese Erfahrung möchte ich weitergeben: Menschen dabei unterstützen, körperliche Spannungen zu lösen, die Signale ihres Körpers besser zu verstehen und selbst Wege zu finden, langfristig achtsamer und ausgeglichener mit sich umzugehen.",
+      "Genau diese Erfahrung möchte ich weitergeben: Ich möchte Menschen dabei unterstützen, körperliche Spannungen zu lösen, die Signale ihres Körpers besser zu verstehen und eigene Wege für einen achtsameren, ausgeglicheneren Umgang mit sich zu finden.",
     ...sharedProfileMedia,
   },
   learnMore: {
@@ -496,7 +496,7 @@ export const verspannungenNackenschmerzenLanding: TopicLandingData = {
     {
       question: "Wie läuft die erste kinesiologische Sitzung ab?",
       answer:
-        "Wir beginnen mit einem Gespräch über deine Beschwerden und deine persönliche Situation. Danach wird die körperzentrierte Arbeit, in welcher die Muskeltestung als körpereigenes Feedbacksystem genutzt wird, Teil der Sitzung sein. Im Nachgespräch wird die ganze Sitzung nochmals aufgegriffen und es werden nachhaltige Schritte besprochen. Das Vorgehen ist individuell und auf dich und dein Anliegen angepasst.",
+        "Wir beginnen mit einem Gespräch über deine Beschwerden und deine persönliche Situation. Danach folgt die körperzentrierte Arbeit, bei der wir den Muskeltest als körpereigenes Feedbacksystem nutzen. Im Nachgespräch greifen wir die Sitzung nochmals auf und besprechen nachhaltige nächste Schritte. Das Vorgehen richte ich ganz nach dir und deinem Anliegen aus.",
     },
     ...sharedFaqItems,
   ],
