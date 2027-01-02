@@ -7260,6 +7260,16 @@ html:has(.deinequelle-design-root) {
   }
 }
 
+@media (max-width: 768px) {
+  .deinequelle-design-root:has([data-mobile-sticky-actions]) {
+    padding-bottom: calc(4.25rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .deinequelle-design-root:has([data-mobile-sticky-actions]) .scroll-to-top {
+    bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px));
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .deinequelle-design-root .scroll-to-top {
     transition: opacity 0.2s ease, visibility 0.2s ease;

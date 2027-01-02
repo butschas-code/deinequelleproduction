@@ -2,6 +2,7 @@
 // must load before the component CSS modules or it wipes their margin/padding.
 import "../deinequelle-design.css";
 import { InfoConversationDialog } from "@/components/contact/InfoConversationDialog";
+import { MobileStickyActions } from "@/components/contact/MobileStickyActions";
 import { Jost } from "next/font/google";
 import { DesignRouteTransition } from "@/components/deinequelle/DesignRouteTransition";
 import { DeineQuelleDesignRuntime } from "@/components/home/DeineQuelleDesignRuntime";
@@ -29,6 +30,7 @@ export default function DesignLayout({
       <DesignRouteTransition>{children}</DesignRouteTransition>
       <DeineQuelleDesignRuntime />
       <InfoConversationDialog />
+      <MobileStickyActions />
       <ScrollToTopButton variant="design" />
     </div>
   );
