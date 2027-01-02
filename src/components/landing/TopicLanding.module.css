@@ -316,21 +316,26 @@
   opacity: 0.8;
 }
 
+.landing .methodIntro {
+  margin-block: clamp(1.75rem, 4vw, 3.25rem) 0.85rem;
+  color: var(--accent);
+  font-size: clamp(1.3rem, 2vw, 1.65rem);
+}
+
 .landing .methodList {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.8rem;
-  margin-top: clamp(1.4rem, 3vw, 2.25rem);
 }
 
 .landing .methodList li {
-  padding: clamp(1rem, 2vw, 1.4rem);
+  padding: clamp(1rem, 2.3vw, 1.65rem);
   border: 1px solid var(--line);
   border-radius: 0.55rem;
   background: var(--paper);
 }
 
-.landing .methodList h3 {
+.landing .methodList h4 {
   color: var(--accent);
   font-family: var(--f-d);
   font-size: 1.125rem;

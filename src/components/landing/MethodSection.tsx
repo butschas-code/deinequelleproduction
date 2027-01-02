@@ -9,6 +9,7 @@ type MethodSectionProps = {
 
 export function MethodSection({ id, data }: MethodSectionProps) {
   const headingId = `${id}-kinesiologie-ansatz`;
+  const stepsHeadingId = `${id}-gemeinsame-arbeit`;
 
   return (
     <section className={styles.method} aria-labelledby={headingId}>
@@ -18,7 +19,7 @@ export function MethodSection({ id, data }: MethodSectionProps) {
           <div className={styles.methodIntroCopy}>
             <p>
               {data.intro ??
-                "In der Kinesiologie nutzen wir den Muskeltest als körpereigenes Rückmeldesystem, um unbewusste Stress- und Belastungsmuster sichtbar zu machen."}
+                "In der Kinesiologie verstehen wir den Muskeltest als eine Art Sprache des Körpers. Er dient als Rückmeldesystem, um mögliche unbewusste Muster und Belastungen zu erkunden."}
             </p>
             <Link href={data.moreHref ?? "/leistungen/kinesiologie"} className={styles.methodMoreLink}>
               <span>{data.moreLabel ?? "Mehr darüber, was Kinesiologie ist"}</span>
@@ -26,10 +27,13 @@ export function MethodSection({ id, data }: MethodSectionProps) {
             </Link>
           </div>
         </div>
-        <ul className={styles.methodList} role="list">
+        <h3 id={stepsHeadingId} className={styles.methodIntro}>
+          {data.stepsHeading ?? "So arbeiten wir gemeinsam"}
+        </h3>
+        <ul className={styles.methodList} role="list" aria-labelledby={stepsHeadingId}>
           {data.steps.map(({ title, text }) => (
             <li key={title}>
-              <h3>{title}</h3>
+              <h4>{title}</h4>
               <p>{text}</p>
             </li>
           ))}

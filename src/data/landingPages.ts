@@ -139,7 +139,7 @@ export const schlafproblemeLanding: TopicLandingData = {
       },
       {
         title: "Muskeltest",
-        text: "Die Muskelreaktion gibt Rückmeldung über unbewusste Stress- und Belastungsmuster.",
+        text: "Ich achte darauf, wie deine Muskeln reagieren, und beziehe diese Rückmeldung in die Sitzung ein.",
       },
       {
         title: "Individuelle Methoden",
@@ -242,7 +242,7 @@ export const kinderwunschLanding: TopicLandingData = {
       },
       {
         title: "Muskeltest",
-        text: "Die Muskelreaktion gibt Rückmeldung über unbewusste Stress- und Belastungsmuster.",
+        text: "Ich achte darauf, wie deine Muskeln reagieren, und beziehe diese Rückmeldung in die Sitzung ein.",
       },
       {
         title: "Individuelle Methoden",
@@ -351,7 +351,7 @@ export const zyklusbeschwerdenLanding: TopicLandingData = {
       },
       {
         title: "Muskeltest",
-        text: "Die Muskelreaktion gibt Rückmeldung über unbewusste Stress- und Belastungsmuster.",
+        text: "Ich achte darauf, wie deine Muskeln reagieren, und beziehe diese Rückmeldung in die Sitzung ein.",
       },
       {
         title: "Individuelle Methoden",
@@ -455,7 +455,7 @@ export const verspannungenNackenschmerzenLanding: TopicLandingData = {
       },
       {
         title: "Muskeltest",
-        text: "Die Muskelreaktion gibt Rückmeldung über unbewusste Stress- und Belastungsmuster.",
+        text: "Ich achte darauf, wie deine Muskeln reagieren, und beziehe diese Rückmeldung in die Sitzung ein.",
       },
       {
         title: "Individuelle Methoden",
